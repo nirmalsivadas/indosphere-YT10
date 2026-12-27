@@ -1,0 +1,10 @@
+/cache/
+/packages/
+/requests/
+/outputs/*.zip
+/outputs/Indosphere_Recut.mp4
+__pycache__/
+*.py[cod]
+*.aux.xml
+*.tmp
+*~
