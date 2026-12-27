@@ -1,0 +1,9 @@
+# Preserve original line endings and checksums on every platform.
+* -text
+*.part binary
+*.mp4 binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.qgz binary
+*.tif binary
