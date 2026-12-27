@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "pcd519ccffb98480c977f5dd4d09003e6",
+  "revision": 1,
+  "history": [
+    {
+      "time": "2026-12-27T09:24:16.596218+00:00",
+      "event": "created"
+    }
+  ],
+  "topic": "The Indosphere: How India Shaped Southeast Asia",
+  "audience": "general",
+  "platform": "YouTube Shorts",
+  "style": "Historical atlas",
+  "profile": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {},
+  "claims": {},
+  "shots": {},
+  "order": [],
+  "editorial": {
+    "hook": "",
+    "structure": "",
+    "script": "",
+    "narration": ""
+  },
+  "assets": {},
+  "audio": {},
+  "decisions": {},
+  "qa": {},
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 0
+}

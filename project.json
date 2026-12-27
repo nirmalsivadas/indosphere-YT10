@@ -1,0 +1,1415 @@
+{
+  "version": 1,
+  "id": "pcd519ccffb98480c977f5dd4d09003e6",
+  "revision": 41,
+  "history": [
+    {
+      "time": "2026-12-27T09:24:16.596218+00:00",
+      "event": "created"
+    },
+    {
+      "time": "2026-12-27T09:26:30.199086+00:00",
+      "event": "import narration"
+    },
+    {
+      "time": "2026-12-27T09:42:37.900541+00:00",
+      "event": "import M01-01"
+    },
+    {
+      "time": "2026-12-27T09:42:37.998998+00:00",
+      "event": "import M01-02"
+    },
+    {
+      "time": "2026-12-27T09:42:38.085001+00:00",
+      "event": "import M01-03"
+    },
+    {
+      "time": "2026-12-27T09:42:38.150379+00:00",
+      "event": "import M01-04"
+    },
+    {
+      "time": "2026-12-27T09:42:38.252726+00:00",
+      "event": "import M03-05"
+    },
+    {
+      "time": "2026-12-27T09:42:38.313413+00:00",
+      "event": "import M02-06"
+    },
+    {
+      "time": "2026-12-27T09:42:38.381989+00:00",
+      "event": "import M02-07"
+    },
+    {
+      "time": "2026-12-27T09:42:38.448985+00:00",
+      "event": "import M03-08"
+    },
+    {
+      "time": "2026-12-27T09:42:38.507936+00:00",
+      "event": "import M09-09"
+    },
+    {
+      "time": "2026-12-27T09:42:38.567941+00:00",
+      "event": "import M04-10"
+    },
+    {
+      "time": "2026-12-27T09:42:38.624870+00:00",
+      "event": "import M09-11"
+    },
+    {
+      "time": "2026-12-27T09:42:38.682466+00:00",
+      "event": "import M04-12"
+    },
+    {
+      "time": "2026-12-27T09:42:38.738170+00:00",
+      "event": "import M05-13"
+    },
+    {
+      "time": "2026-12-27T09:42:38.794369+00:00",
+      "event": "import M05-14"
+    },
+    {
+      "time": "2026-12-27T09:42:38.876260+00:00",
+      "event": "import M04-15"
+    },
+    {
+      "time": "2026-12-27T09:42:38.959329+00:00",
+      "event": "import M09-16"
+    },
+    {
+      "time": "2026-12-27T09:42:39.023930+00:00",
+      "event": "import M02-17"
+    },
+    {
+      "time": "2026-12-27T09:42:39.087766+00:00",
+      "event": "import M06-18"
+    },
+    {
+      "time": "2026-12-27T09:42:39.177719+00:00",
+      "event": "import M06-19"
+    },
+    {
+      "time": "2026-12-27T09:42:39.233160+00:00",
+      "event": "import M07-20"
+    },
+    {
+      "time": "2026-12-27T09:42:39.287248+00:00",
+      "event": "import M07-21"
+    },
+    {
+      "time": "2026-12-27T09:42:39.352334+00:00",
+      "event": "import M08-22"
+    },
+    {
+      "time": "2026-12-27T09:42:39.409368+00:00",
+      "event": "import M11-23"
+    },
+    {
+      "time": "2026-12-27T09:42:39.465735+00:00",
+      "event": "import M11-24"
+    },
+    {
+      "time": "2026-12-27T09:42:39.532157+00:00",
+      "event": "import M11-25"
+    },
+    {
+      "time": "2026-12-27T09:42:39.611067+00:00",
+      "event": "import M09-26"
+    },
+    {
+      "time": "2026-12-27T09:42:39.686569+00:00",
+      "event": "import M09-27"
+    },
+    {
+      "time": "2026-12-27T09:42:39.751465+00:00",
+      "event": "import M12-28"
+    },
+    {
+      "time": "2026-12-27T09:42:39.806717+00:00",
+      "event": "import M10-29"
+    },
+    {
+      "time": "2026-12-27T09:42:39.860467+00:00",
+      "event": "import M11-30"
+    },
+    {
+      "time": "2026-12-27T09:42:39.906932+00:00",
+      "event": "import M12-31"
+    },
+    {
+      "time": "2026-12-27T09:42:39.983438+00:00",
+      "event": "import M12-32"
+    },
+    {
+      "time": "2026-12-27T09:42:40.064136+00:00",
+      "event": "import M12-33"
+    },
+    {
+      "time": "2026-12-27T09:42:40.167034+00:00",
+      "event": "import M12-34"
+    },
+    {
+      "time": "2026-12-27T09:42:40.258518+00:00",
+      "event": "import AudioNarration"
+    },
+    {
+      "time": "2026-12-27T09:42:40.412921+00:00",
+      "event": "import AudioScore"
+    },
+    {
+      "time": "2026-12-27T09:42:40.561152+00:00",
+      "event": "import AudioEffects"
+    },
+    {
+      "time": "2026-12-27T09:42:40.593068+00:00",
+      "event": "Step 1 atlas, original 30 fps shots and narrative stems"
+    },
+    {
+      "time": "2026-12-27T09:46:35.986064+00:00",
+      "event": "Add map references and review verification"
+    }
+  ],
+  "topic": "The Indosphere: How India Shaped Southeast Asia",
+  "audience": "general",
+  "platform": "YouTube Shorts",
+  "style": "Historical atlas",
+  "profile": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {
+    "w0": {
+      "title": "The Earliest Indic State: Kutai",
+      "url": "https://press-files.anu.edu.au/downloads/press/p69411/mobile/ch15s02.html"
+    },
+    "w1": {
+      "title": "Angkor - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/668"
+    },
+    "w2": {
+      "title": "Nalanda copper plate grant",
+      "url": "https://museumsofindia.gov.in/repository/record/nat_del-47-51-22228"
+    },
+    "w3": {
+      "title": "The Naval Expeditions of the Cholas in the Context of Asian History (Chapter 1) - Nagapattinam to Suvarnadwipa",
+      "url": "https://www.cambridge.org/core/books/abs/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977"
+    },
+    "w4": {
+      "title": "Laguna town unveils marker honoring PH’s oldest calendar-dated document – Philippine Information Agency",
+      "url": "https://pia.gov.ph/news/luzon/calabarzon/laguna-town-unveils-marker-honoring-phs-oldest-calendar-dated-document/"
+    },
+    "w5": {
+      "title": "Was Majapahit really an empire?",
+      "url": "https://researchportalplus.anu.edu.au/en/publications/was-majapahit-really-an-empire/"
+    },
+    "y0": {
+      "title": "Pyu Ancient Cities - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1444"
+    },
+    "y1": {
+      "title": "My Son Sanctuary - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/949"
+    },
+    "y2": {
+      "title": "Temple Zone of Sambor Prei Kuk, Archaeological Site of Ancient Ishanapura - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1532/"
+    },
+    "y3": {
+      "title": "Borobudur Temple Compounds - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/592"
+    },
+    "y4": {
+      "title": "About the Silk Roads | UNESCO",
+      "url": "https://www.unesco.org/en/silk-roads/about-silk-roads"
+    },
+    "y5": {
+      "title": "Lost Kingdoms",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/lost-kingdoms"
+    },
+    "y6": {
+      "title": "Insight 55: The Spread of Islam in Southeast Asia c.1275-c.1625 – NUS – Middle East Institute",
+      "url": "https://mei.nus.edu.sg/publication/insight-55-the-spread-of-islam-in-southeast-asia-c-1275-c-1625/"
+    },
+    "y7": {
+      "title": "Sbek Thom, Khmer shadow theatre - UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/le-sbek-thom-theatre-dombres-khmer-00108?RL=00108"
+    },
+    "y8": {
+      "title": "Indian Migration into Malaya and Singapore During the British Period | BiblioAsia",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-3-issue3-oct-2007-indian-migration-british-malaya-singapore/"
+    },
+    "y9": {
+      "title": "Sīhaḷa Saṅgha and Laṅkā in Later Premodern Southeast Asia",
+      "url": "https://www.cambridge.org/core/books/abs/buddhist-dynamics-in-premodern-and-early-modern-southeast-asia/sihala-sangha-and-lanka-in-later-premodern-southeast-asia/96DCFD92254202135F73CC717CC950A9"
+    },
+    "y11": {
+      "title": "Localisation of Indian Infl uences as Refl ected in the Laotian Versions of the Ramayana",
+      "url": "https://www.cambridge.org/core/books/abs/early-interactions-between-south-and-southeast-asia/localisation-of-indian-infl-uences-as-refl-ected-in-the-laotian-versions-of-the-ramayana/23D595D79742A0FB82F20A776E597BC0"
+    },
+    "z0": {
+      "title": "Prambanan Temple Compounds - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/642"
+    },
+    "z1": {
+      "title": "Bagan - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1588"
+    },
+    "z2": {
+      "title": "Historic City of Ayutthaya - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/576/"
+    },
+    "z7": {
+      "title": "Khon, masked dance drama in Thailand - UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/khon-masked-dance-drama-in-thailand-01385"
+    },
+    "z8": {
+      "title": "Wayang puppet theatre - UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/RL/wayang-kulit-javanese-and-balinese-shadow-puppet-theatre-00063"
+    },
+    "z9": {
+      "title": "Individual case study - UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/individual-case-study-00988?id=00013"
+    },
+    "z10": {
+      "title": "Central Sector of the Imperial Citadel of Thang Long - Hanoi - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1328"
+    },
+    "z11": {
+      "title": "Phnom Kulen: Archeological Site/Ancient Site of Mahendraparvata  - UNESCO Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6460"
+    },
+    "b0": {
+      "title": "Lineages and Encounters - The World of South Asian Scripts - The University of Chicago Library",
+      "url": "https://www.lib.uchicago.edu/collex/exhibits/world-south-asian-scripts/lineages-and-encounters/"
+    },
+    "b3": {
+      "title": "Śrīvijaya | The Oxford World History of Empire: Volume Two: The History of Empires | Oxford Academic",
+      "url": "https://academic.oup.com/book/39071/chapter-abstract/338392642"
+    },
+    "b4": {
+      "title": "Baroque Churches of the Philippines - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/677"
+    },
+    "b5": {
+      "title": "Indian Labour, Labour Standards, and Workers' Health in Burma and Malaya, 1900–1940",
+      "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/indian-labour-labour-standards-and-workers-health-in-burma-and-malaya-19001940/29ECD2EAD8E8E5D038F9A4B9FB00AC6F"
+    },
+    "b6": {
+      "title": "Angkor Wat - APSARA National Authority",
+      "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+    },
+    "b8": {
+      "title": "Osaka University · Burmese versions of the Rama story",
+      "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/80067/poufs_24.pdf#page=18"
+    },
+    "c0": {
+      "title": "The Ciaruteun Inscription and the Kingdom of Tarumanagara | Nusantara Museum",
+      "url": "https://indonesiamuseum.org/en/articles/the-ciaruteun-inscription-and-the-kingdom-of-tarumanagara"
+    },
+    "c1": {
+      "title": "Michael Everson · Historical background on Khmer writing",
+      "url": "https://unicode.org/wg2/docs/n2412.pdf#page=2"
+    },
+    "c2": {
+      "title": "The Laguna Copperplate Inscription: Tenth-Century Luzon, Java, and the Malay World",
+      "url": "https://archium.ateneo.edu/phstudies/vol70/iss2/2/"
+    },
+    "c3": {
+      "title": "Bayon - APSARA National Authority",
+      "url": "https://apsaraauthority.gov.kh/2021/08/05/bayon/"
+    },
+    "c4": {
+      "title": "Kaveripoompattinam",
+      "url": "https://www.tnarch.gov.in/Library%20BOOk%20PDF/Kaveripoompattinam.pdf#page=1"
+    },
+    "b2": {
+      "title": "‘Lan Xang, The Kingdom of a Million Elephants’ – A Tour of Laos with Catherine Maudsley - The University of Hong Kong Museum Society",
+      "url": "https://www.hkums.com/activity/lan-xang-the-kingdom-of-a-million-elephants-a-tour-of-laos-with-catherine-maudsley/"
+    }
+  },
+  "claims": {
+    "M1": {
+      "text": "The Bay of Bengal. Kaveripattinam was an early Tamil port. The film follows both eastbound and westbound crossings. The wind marks show the general seasonal reversal over the bay. Specific departures, crews and dates are unknown. The approach to Sri Lanka ends at the coast. The island symbol identifies a region.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 1.",
+      "citations": [
+        {
+          "source": "c4",
+          "locator": "Kaveripoompattinam"
+        },
+        {
+          "source": "y4",
+          "locator": "About the Silk Roads | UNESCO"
+        }
+      ]
+    },
+    "M2": {
+      "text": "Funan, Champa and the first royal records. The outlines show clusters of sites on the lower Mekong, the central Vietnamese coast and the Mahakam. The seven Kutai yūpa commemorate Mulavarman’s offerings. Their date comes from letterforms. A late fourth-century attribution is widely used, while the review allows a fourth-to-fifth-century range. Ciaruteun is separate evidence for Purnavarman in West Java. There is no evidence here for a common sovereign.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 2.",
+      "citations": [
+        {
+          "source": "w0",
+          "locator": "The Earliest Indic State: Kutai"
+        },
+        {
+          "source": "c0",
+          "locator": "The Ciaruteun Inscription and the Kingdom of Tarumanagara | Nusantara Museum"
+        },
+        {
+          "source": "y5",
+          "locator": "Lost Kingdoms"
+        },
+        {
+          "source": "y1",
+          "locator": "My Son Sanctuary - UNESCO World Heritage Centre"
+        }
+      ]
+    },
+    "M3": {
+      "text": "Brahmi, Pallava forms and Sanskrit. The upper node groups writing traditions with Brahmi ancestry. The lower labels mix scripts and the languages of inscriptions. Read the columns as examples of regional use. Mon and later Burmese are differentiated, and the pairing of Old Malay with Kawi does not assert direct descent. The lines summarise exchange between literate centres. They cannot establish an itinerary or a single alphabet for the whole region. Gupta, Pallava and Pala colours identify selected source regions.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 3.",
+      "citations": [
+        {
+          "source": "b0",
+          "locator": "Lineages and Encounters - The World of South Asian Scripts - The University of Chicago Library"
+        },
+        {
+          "source": "c1",
+          "locator": "Michael Everson · Historical background on Khmer writing"
+        },
+        {
+          "source": "w0",
+          "locator": "The Earliest Indic State: Kutai"
+        },
+        {
+          "source": "c2",
+          "locator": "The Laguna Copperplate Inscription: Tenth-Century Luzon, Java, and the Malay World"
+        }
+      ]
+    },
+    "M4": {
+      "text": "Mainland centres. Three separate Pyu sites anchor the Irrawaddy sequence. Nakhon Pathom anchors Mon Buddhist art. Chenla is represented around Sambor Prei Kuk, associated with Ishanapura. Óc Eo remains on the later view as an archaeological reference. Evidence of sculpture or writing cannot determine the reach of a court. The Vietnam comparison moves forward to the period of independent Đại Việt, with Thăng Long and the Cham sanctuary of Mỹ Sơn on separate parts of the coast and river system.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 4.",
+      "citations": [
+        {
+          "source": "y0",
+          "locator": "Pyu Ancient Cities - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "y2",
+          "locator": "Temple Zone of Sambor Prei Kuk, Archaeological Site of Ancient Ishanapura - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "y5",
+          "locator": "Lost Kingdoms"
+        },
+        {
+          "source": "y1",
+          "locator": "My Son Sanctuary - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "z10",
+          "locator": "Central Sector of the Imperial Citadel of Thang Long - Hanoi - UNESCO World Heritage Centre"
+        }
+      ]
+    },
+    "M5": {
+      "text": "Kulen, Angkor and the water network. The court tradition connects Jayavarman II with Phnom Kulen in 802. The testimony is retrospective. The later heartland wash shows the changing focus around the lake, without projecting a thirteenth-century empire back into 802. Angkor Wat was a Vishnu temple under Suryavarman II. Jayavarman VII’s Bayon belongs to a later building phase. Buddhist use of Angkor Wat continued much later than the construction dates shown. The inset locates barays and enclosures schematically. Field symbols, canal lines and the seasonal lake edge are illustrative.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 5.",
+      "citations": [
+        {
+          "source": "z11",
+          "locator": "Phnom Kulen: Archeological Site/Ancient Site of Mahendraparvata  - UNESCO Centre du patrimoine mondial"
+        },
+        {
+          "source": "w1",
+          "locator": "Angkor - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "b6",
+          "locator": "Angkor Wat - APSARA National Authority"
+        },
+        {
+          "source": "c3",
+          "locator": "Bayon - APSARA National Authority"
+        }
+      ]
+    },
+    "M6": {
+      "text": "A port polity and a scholarly endowment. The Straits wash links ports associated with Srivijaya. Palembang, Jambi, Bangka and Kedah had changing roles and different relationships to its rulers. The Nalanda copperplate records the grant of five villages by Devapala for the monastery associated with Balaputradeva. The violet line depicts the patronage connection. A port of transit through Bengal is illustrative.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 6.",
+      "citations": [
+        {
+          "source": "b3",
+          "locator": "Śrīvijaya | The Oxford World History of Empire: Volume Two: The History of Empires | Oxford Academic"
+        },
+        {
+          "source": "w2",
+          "locator": "Nalanda copper plate grant"
+        }
+      ]
+    },
+    "M7": {
+      "text": "Central and East Java. Borobudur belongs to the eighth and ninth centuries. The Prambanan complex developed over time, and the film allows a ninth-to-tenth-century span. These dedications cannot sort every dynasty into a single faith. Trowulan marks the Majapahit core in eastern Java from the late thirteenth century. Hatching on Bali and dashed lines toward other islands distinguish claims and differing dependencies. They do not assign a uniform tributary status to every port.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 7.",
+      "citations": [
+        {
+          "source": "y3",
+          "locator": "Borobudur Temple Compounds - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "z0",
+          "locator": "Prambanan Temple Compounds - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "w5",
+          "locator": "Was Majapahit really an empire?"
+        }
+      ]
+    },
+    "M8": {
+      "text": "The 1025 expedition. The film returns explicitly to 1025 after Majapahit. A Chola record describes an attack on Srivijaya and names Kadaram among the objectives. Nagapattinam anchors the Tamil coast. Its use here cannot establish the embarkation point. The painted fork shows candidate approaches to Kedah and the Palembang area. Neither the exact sequence nor the sea track is recoverable. The red line disappears with the shot.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 8.",
+      "citations": [
+        {
+          "source": "w3",
+          "locator": "The Naval Expeditions of the Cholas in the Context of Asian History (Chapter 1) - Nagapattinam to Suvarnadwipa"
+        },
+        {
+          "source": "b3",
+          "locator": "Śrīvijaya | The Oxford World History of Empire: Volume Two: The History of Empires | Oxford Academic"
+        }
+      ]
+    },
+    "M9": {
+      "text": "Mainland Theravada and epic versions. Buddhist patronage at Pagan and monastic exchanges with Lanka developed over centuries. Routes between monasteries stand for ordination, study and travel. The broad date ranges for Sukhothai, Ava, Ayutthaya and Lan Xang compare royal centres through time. They do not imply that all had identical dates or stable borders. The epic names are associated with language communities. Markers at capital cities are locators, not documented places of first composition.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 9.",
+      "citations": [
+        {
+          "source": "z1",
+          "locator": "Bagan - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "y9",
+          "locator": "Sīhaḷa Saṅgha and Laṅkā in Later Premodern Southeast Asia"
+        },
+        {
+          "source": "z2",
+          "locator": "Historic City of Ayutthaya - UNESCO World Heritage Centre"
+        },
+        {
+          "source": "b2",
+          "locator": "‘Lan Xang, The Kingdom of a Million Elephants’ – A Tour of Laos with Catherine Maudsley - The University of Hong Kong Museum Society"
+        },
+        {
+          "source": "y11",
+          "locator": "Localisation of Indian Infl uences as Refl ected in the Laotian Versions of the Ramayana"
+        },
+        {
+          "source": "b8",
+          "locator": "Osaka University · Burmese versions of the Rama story"
+        }
+      ]
+    },
+    "M10": {
+      "text": "Coastal Islamisation. The commercial sequence distinguishes Pasai, Malacca, Aceh, Demak, Brunei and finally Makassar. The last stop extends into the early seventeenth century to avoid implying a sixteenth-century conversion of the entire network. The order of animated lines compresses multiple independent processes. They do not specify which merchant introduced a religion.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 10.",
+      "citations": [
+        {
+          "source": "y6",
+          "locator": "Insight 55: The Spread of Islam in Southeast Asia c.1275-c.1625 – NUS – Middle East Institute"
+        }
+      ]
+    },
+    "M11": {
+      "text": "The Philippines. The Laguna plate carries a date equivalent to 900 CE. Lumban marks its discovery region. The writing and vocabulary connect Luzon with a much wider literate and trading world. The text concerns a debt. The voice calls the plate tenth-century, following one scholarly convention. By strict ordinal reckoning 900 is the final year of the ninth century. The map prints the actual year and the subtitles preserve the supplied wording. The later Manila and Cebu sequence shifts to Christian institutions under Spanish rule.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 11.",
+      "citations": [
+        {
+          "source": "w4",
+          "locator": "Laguna town unveils marker honoring PH’s oldest calendar-dated document – Philippine Information Agency"
+        },
+        {
+          "source": "c2",
+          "locator": "The Laguna Copperplate Inscription: Tenth-Century Luzon, Java, and the Malay World"
+        },
+        {
+          "source": "b4",
+          "locator": "Baroque Churches of the Philippines - UNESCO World Heritage Centre"
+        }
+      ]
+    },
+    "M12": {
+      "text": "Performance, survival and migration. Java, Cambodia and Thailand have distinct forms of puppetry and performance. Bali retains Hindu practices in a local ritual and agricultural landscape. The cyan arrows separate nineteenth- and twentieth-century migration to Burma, Malaya and Singapore from early seafaring. Workers and families travelled under different colonial labour regimes. A single arrow cannot specify their individual origins or conditions.",
+      "checked": true,
+      "uncertainty": "Geographic generalisation. See historical dossier, map 12.",
+      "citations": [
+        {
+          "source": "y7",
+          "locator": "Sbek Thom, Khmer shadow theatre - UNESCO Intangible Cultural Heritage"
+        },
+        {
+          "source": "z7",
+          "locator": "Khon, masked dance drama in Thailand - UNESCO Intangible Cultural Heritage"
+        },
+        {
+          "source": "z8",
+          "locator": "Wayang puppet theatre - UNESCO Intangible Cultural Heritage"
+        },
+        {
+          "source": "z9",
+          "locator": "Individual case study - UNESCO Intangible Cultural Heritage"
+        },
+        {
+          "source": "y8",
+          "locator": "Indian Migration into Malaya and Singapore During the British Period | BiblioAsia"
+        },
+        {
+          "source": "b5",
+          "locator": "Indian Labour, Labour Standards, and Workers' Health in Burma and Malaya, 1900–1940"
+        }
+      ]
+    }
+  },
+  "shots": {
+    "M01-01": {
+      "frames": 228,
+      "asset": "M01-01",
+      "layers": [],
+      "caption": "The Indosphere: How India SHAPED Southeast Asia. Across Southeast Asia, from Myanmar to the Philippines,",
+      "board": "The Indosphere | INDIA  /  SOUTHEAST ASIA | How India shaped Southeast Asia",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M01-02": {
+      "frames": 218,
+      "asset": "M01-02",
+      "layers": [],
+      "caption": "Indian ideas reshaped kingdoms, religions, scripts and art. But this was NOT an Indian conquest.",
+      "board": "A sea of exchange | c. 200 BCE – 300 CE | Merchants sailed in both directions",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M01-03": {
+      "frames": 196,
+      "asset": "M01-03",
+      "layers": [],
+      "caption": "Local peoples adopted and transformed ideas arriving through trade and travel. From the early centuries CE,",
+      "board": "The monsoon crossing | EARLY CENTURIES CE | Summer winds reverse in winter",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M01-04": {
+      "frames": 120,
+      "asset": "M01-04",
+      "layers": [],
+      "caption": "merchants, monks and Brahmin scholars crossed the Bay of Bengal.",
+      "board": "Ports of the bay | EARLY CENTURIES CE | Coastal trade and open-water passages",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M03-05": {
+      "frames": 258,
+      "asset": "M03-05",
+      "layers": [],
+      "caption": "Sanskrit became a language of royal inscriptions; Brahmi-derived scripts, including southern Pallava forms, inspired local writing systems.",
+      "board": "The language of courts | 4TH – 8TH CENTURIES | Sanskrit in royal inscriptions",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M02-06": {
+      "frames": 169,
+      "asset": "M02-06",
+      "layers": [],
+      "caption": "By the fourth century, King Mulavarman’s Sanskrit inscriptions appeared at Kutai, Borneo.",
+      "board": "The stones of Kutai | c. 4TH – 5TH CENTURIES | Seven yūpa record royal offerings",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M02-07": {
+      "frames": 184,
+      "asset": "M02-07",
+      "layers": [],
+      "caption": "On the mainland, Funan flourished around the Mekong, while Champa grew along Vietnam’s central coast.",
+      "board": "Delta and coast | c. 4TH – 6TH CENTURIES | Funan in the delta  ·  Cham coastal centres",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M03-08": {
+      "frames": 187,
+      "asset": "M03-08",
+      "layers": [],
+      "caption": "Pallava script traditions, Chola maritime networks and Pala Buddhist monasteries were major links;",
+      "board": "Courts and monasteries | 4TH – 11TH CENTURIES | Pallava scripts  ·  Chola ports  ·  Pala learning",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M09-09": {
+      "frames": 100,
+      "asset": "M09-09",
+      "layers": [],
+      "caption": "Sri Lanka later helped transmit Theravada lineages.",
+      "board": "Monastic journeys | 12TH – 15TH CENTURIES | Theravada lineages across the bay",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M04-10": {
+      "frames": 101,
+      "asset": "M04-10",
+      "layers": [],
+      "caption": "In Myanmar, the Pyu cities embraced Buddhism;",
+      "board": "The Pyu cities | c. 4TH – 9TH CENTURIES | Buddhist centres of the Irrawaddy valley",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M09-11": {
+      "frames": 104,
+      "asset": "M09-11",
+      "layers": [],
+      "caption": "under Anawrahta, Pagan became a Theravada centre.",
+      "board": "Anawrahta’s Pagan | 11TH CENTURY | Royal patronage of Theravada Buddhism",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M04-12": {
+      "frames": 99,
+      "asset": "M04-12",
+      "layers": [],
+      "caption": "Mon Dvaravati spread Buddhist art in Thailand.",
+      "board": "Mon Buddhist art | 6TH – 9TH CENTURIES | Mon centres and early Khmer courts",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M05-13": {
+      "frames": 199,
+      "asset": "M05-13",
+      "layers": [],
+      "caption": "In Cambodia, Jayavarman the Second traditionally marks the beginning of Angkor's royal age around 802.",
+      "board": "The rise of Angkor | c. 802  /  JAYAVARMAN II | 802 is a traditional foundation date",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M05-14": {
+      "frames": 161,
+      "asset": "M05-14",
+      "layers": [],
+      "caption": "Under Suryavarman the Second, Angkor Wat was built for Vishnu, later becoming Buddhist.",
+      "board": "Angkor Wat | 12TH – 13TH CENTURIES | Vishnu’s temple later became Buddhist",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M04-15": {
+      "frames": 218,
+      "asset": "M04-15",
+      "layers": [],
+      "caption": "In Vietnam, Champa’s rulers honoured Shiva at My Son, while northern Dai Viet was shaped more strongly by China.",
+      "board": "Two traditions in Vietnam | 11TH – 13TH CENTURIES | The Cham sanctuary of Shiva at Mỹ Sơn",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M09-16": {
+      "frames": 186,
+      "asset": "M09-16",
+      "layers": [],
+      "caption": "Indian epics became Laos’s Phra Lak Phra Lam, Thailand’s Ramakien and Cambodia’s Reamker.",
+      "board": "The Ramayana retold | REGIONAL TRADITIONS | Local versions of the epic",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M02-17": {
+      "frames": 153,
+      "asset": "M02-17",
+      "layers": [],
+      "caption": "Across the islands, Sanskrit and Indic scripts appeared in Kutai and Tarumanagara.",
+      "board": "Writing on stone | 4TH – 5TH CENTURIES | Sanskrit evidence in two royal centres",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M06-18": {
+      "frames": 155,
+      "asset": "M06-18",
+      "layers": [],
+      "caption": "From the seventh century, Buddhist Srivijaya controlled key maritime ports from Sumatra.",
+      "board": "Srivijaya | 7TH – 10TH CENTURIES | A maritime power anchored in ports",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M06-19": {
+      "frames": 183,
+      "asset": "M06-19",
+      "layers": [],
+      "caption": "Its ruler Balaputradeva founded a monastery at Nalanda with support from Pala king Devapala.",
+      "board": "From Sumatra to Nalanda | 9TH CENTURY  /  DEVAPALA | Five villages supported the monastery",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M07-20": {
+      "frames": 152,
+      "asset": "M07-20",
+      "layers": [],
+      "caption": "In Java, the Sailendras built Borobudur; Hindu Mataram built Prambanan.",
+      "board": "Java’s temple country | 8TH – 10TH CENTURIES | Sailendra patronage  ·  Buddhist Borobudur",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M07-21": {
+      "frames": 101,
+      "asset": "M07-21",
+      "layers": [],
+      "caption": "Majapahit later became a major Javanese power.",
+      "board": "Majapahit | 1293 – 15TH CENTURY | Court claims extended beyond the core",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M08-22": {
+      "frames": 141,
+      "asset": "M08-22",
+      "layers": [],
+      "caption": "In 1025, Rajendra Chola’s navy raided Srivijaya’s ports.",
+      "board": "The Chola expedition | 1025  /  RAJENDRA CHOLA I | Port raids  ·  The fleet’s course is uncertain",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M11-23": {
+      "frames": 65,
+      "asset": "M11-23",
+      "layers": [],
+      "caption": "The Philippines joined these networks too.",
+      "board": "Luzon and the Malay world | c. 900 CE | Ports linked the islands to the mainland",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M11-24": {
+      "frames": 187,
+      "asset": "M11-24",
+      "layers": [],
+      "caption": "The tenth-century Laguna Copperplate, written in an Indic-derived script with Sanskrit and Old Malay elements,",
+      "board": "The Laguna Copperplate | 900 CE  /  LUZON | Kawi script  ·  Old Malay and Sanskrit",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M11-25": {
+      "frames": 152,
+      "asset": "M11-25",
+      "layers": [],
+      "caption": "links Luzon to the wider Malay world, though it does not prove an Indian-ruled kingdom.",
+      "board": "Across the Java Sea | 9TH – 10TH CENTURIES | The inscription attests contact, not rule",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M09-26": {
+      "frames": 128,
+      "asset": "M09-26",
+      "layers": [],
+      "caption": "Over centuries, Hinduism and Buddhism blended with local beliefs.",
+      "board": "Theravada networks | 14TH – 16TH CENTURIES | Monks travelled between royal centres",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M09-27": {
+      "frames": 158,
+      "asset": "M09-27",
+      "layers": [],
+      "caption": "Sanskrit words, scripts, epics, temple architecture, dance and theatre",
+      "board": "New centres of power | 14TH – EARLY 18TH CENTURIES | Burmese, Tai, Lao and Khmer courts",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M12-28": {
+      "frames": 194,
+      "asset": "M12-28",
+      "layers": [],
+      "caption": "took distinct Southeast Asian forms—from Javanese wayang kulit to Thai Khon and Khmer Sbek Thom.",
+      "board": "The performing arts | LIVING TRADITIONS | Stories passed from stage to stage",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M10-29": {
+      "frames": 96,
+      "asset": "M10-29",
+      "layers": [],
+      "caption": "Islam later spread across maritime Southeast Asia;",
+      "board": "Muslim trading ports | 13TH – EARLY 17TH CENTURIES | Coastal courts changed at different times",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M11-30": {
+      "frames": 79,
+      "asset": "M11-30",
+      "layers": [],
+      "caption": "Christianity transformed the Philippines.",
+      "board": "The Philippines | FROM THE 16TH CENTURY | Early centres of Christianity",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M12-31": {
+      "frames": 89,
+      "asset": "M12-31",
+      "layers": [],
+      "caption": "Yet Indian heritage survives in Hindu Bali,",
+      "board": "Hindu Bali | 16TH CENTURY – PRESENT | Ritual traditions endure on Bali",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M12-32": {
+      "frames": 169,
+      "asset": "M12-32",
+      "layers": [],
+      "caption": "Buddhist traditions, royal ceremonies, languages and Ramayana performances.",
+      "board": "Court and stage | MODERN MAINLAND | Buddhist traditions and royal performance",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M12-33": {
+      "frames": 193,
+      "asset": "M12-33",
+      "layers": [],
+      "caption": "Nineteenth- and twentieth-century Indian migrants added another layer in Malaya, Burma and Singapore.",
+      "board": "Indian migration | 19TH – 20TH CENTURIES | Burma  ·  Malaya  ·  Singapore",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "M12-34": {
+      "frames": 232,
+      "asset": "M12-34",
+      "layers": [],
+      "caption": "There was NO single end to Indianization. It became a shared, continually changing heritage.",
+      "board": "A shared heritage | SOUTH AND SOUTHEAST ASIA  /  TODAY | Each society made these traditions its own",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    }
+  },
+  "order": [
+    "M01-01",
+    "M01-02",
+    "M01-03",
+    "M01-04",
+    "M03-05",
+    "M02-06",
+    "M02-07",
+    "M03-08",
+    "M09-09",
+    "M04-10",
+    "M09-11",
+    "M04-12",
+    "M05-13",
+    "M05-14",
+    "M04-15",
+    "M09-16",
+    "M02-17",
+    "M06-18",
+    "M06-19",
+    "M07-20",
+    "M07-21",
+    "M08-22",
+    "M11-23",
+    "M11-24",
+    "M11-25",
+    "M09-26",
+    "M09-27",
+    "M12-28",
+    "M10-29",
+    "M11-30",
+    "M12-31",
+    "M12-32",
+    "M12-33",
+    "M12-34"
+  ],
+  "editorial": {
+    "hook": "How did ideas cross a sea without a single empire?",
+    "structure": "Trade, writing, mainland courts, island networks, the Philippines, faith and migration.",
+    "script": "The Indosphere: How India SHAPED Southeast Asia. Across Southeast Asia, from Myanmar to the Philippines, Indian ideas reshaped kingdoms, religions, scripts and art. But this was NOT an Indian conquest. Local peoples adopted and transformed ideas arriving through trade and travel. From the early centuries CE, merchants, monks and Brahmin scholars crossed the Bay of Bengal. Sanskrit became a language of royal inscriptions; Brahmi-derived scripts, including southern Pallava forms, inspired local writing systems. By the fourth century, King Mulavarman’s Sanskrit inscriptions appeared at Kutai, Borneo. On the mainland, Funan flourished around the Mekong, while Champa grew along Vietnam’s central coast. Pallava script traditions, Chola maritime networks and Pala Buddhist monasteries were major links; Sri Lanka later helped transmit Theravada lineages. In Myanmar, the Pyu cities embraced Buddhism; under Anawrahta, Pagan became a Theravada centre. Mon Dvaravati spread Buddhist art in Thailand. In Cambodia, Jayavarman the Second traditionally marks the beginning of Angkor's royal age around 802. Under Suryavarman the Second, Angkor Wat was built for Vishnu, later becoming Buddhist. In Vietnam, Champa’s rulers honoured Shiva at My Son, while northern Dai Viet was shaped more strongly by China. Indian epics became Laos’s Phra Lak Phra Lam, Thailand’s Ramakien and Cambodia’s Reamker. Across the islands, Sanskrit and Indic scripts appeared in Kutai and Tarumanagara. From the seventh century, Buddhist Srivijaya controlled key maritime ports from Sumatra. Its ruler Balaputradeva founded a monastery at Nalanda with support from Pala king Devapala. In Java, the Sailendras built Borobudur; Hindu Mataram built Prambanan. Majapahit later became a major Javanese power. In 1025, Rajendra Chola’s navy raided Srivijaya’s ports. The Philippines joined these networks too. The tenth-century Laguna Copperplate, written in an Indic-derived script with Sanskrit and Old Malay elements, links Luzon to the wider Malay world, though it does not prove an Indian-ruled kingdom. Over centuries, Hinduism and Buddhism blended with local beliefs. Sanskrit words, scripts, epics, temple architecture, dance and theatre took distinct Southeast Asian forms—from Javanese wayang kulit to Thai Khon and Khmer Sbek Thom. Islam later spread across maritime Southeast Asia; Christianity transformed the Philippines. Yet Indian heritage survives in Hindu Bali, Buddhist traditions, royal ceremonies, languages and Ramayana performances. Nineteenth- and twentieth-century Indian migrants added another layer in Malaya, Burma and Singapore. There was NO single end to Indianization. It became a shared, continually changing heritage.",
+    "narration": "AudioNarration"
+  },
+  "assets": {
+    "narration": {
+      "file": "assets/da3b22f4b0fd0bbf790a4011aac566dd81e8c6be3b70e319ae13aee14e2c0312.mp3",
+      "sha256": "da3b22f4b0fd0bbf790a4011aac566dd81e8c6be3b70e319ae13aee14e2c0312",
+      "source": "original",
+      "provider": "local",
+      "rights": "User-supplied ElevenLabs narration for private review",
+      "scope": "private",
+      "state": "draft"
+    },
+    "M01-01": {
+      "file": "assets/59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a.mp4",
+      "sha256": "59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-02": {
+      "file": "assets/3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157.mp4",
+      "sha256": "3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-03": {
+      "file": "assets/b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb.mp4",
+      "sha256": "b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-04": {
+      "file": "assets/00a01cea16bb6918dc8b358efd3167f3c495ad3e533c39d4f74cf7d9cd4c8e63.mp4",
+      "sha256": "00a01cea16bb6918dc8b358efd3167f3c495ad3e533c39d4f74cf7d9cd4c8e63",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M03-05": {
+      "file": "assets/b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee.mp4",
+      "sha256": "b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M02-06": {
+      "file": "assets/36d88c1bf14a6478160186a7484c0da6d273617d2fabc8f749c11729b28fe5b5.mp4",
+      "sha256": "36d88c1bf14a6478160186a7484c0da6d273617d2fabc8f749c11729b28fe5b5",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M02-07": {
+      "file": "assets/5c3c8e85c8daaf57517ec5782f1bf667e8b96c04892b28f9cf59578387312bbb.mp4",
+      "sha256": "5c3c8e85c8daaf57517ec5782f1bf667e8b96c04892b28f9cf59578387312bbb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M03-08": {
+      "file": "assets/1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c.mp4",
+      "sha256": "1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-09": {
+      "file": "assets/90217b4b1d76350e6c00822f2fb16c011d635a90e390447a8546ff34bc3b27c7.mp4",
+      "sha256": "90217b4b1d76350e6c00822f2fb16c011d635a90e390447a8546ff34bc3b27c7",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M04-10": {
+      "file": "assets/1613a3591495eb04d3af5ec4f078a296a20d88c5f76c933707e0f5b8475a7877.mp4",
+      "sha256": "1613a3591495eb04d3af5ec4f078a296a20d88c5f76c933707e0f5b8475a7877",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-11": {
+      "file": "assets/6913f00f41abc9c91087e83f0873f1a56f580e4363997af54310e17778b339b4.mp4",
+      "sha256": "6913f00f41abc9c91087e83f0873f1a56f580e4363997af54310e17778b339b4",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M04-12": {
+      "file": "assets/92a49794a51ae2189b901ecf1e28595cf5cf2b159bb2fe340be59cbb0960fb3b.mp4",
+      "sha256": "92a49794a51ae2189b901ecf1e28595cf5cf2b159bb2fe340be59cbb0960fb3b",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M05-13": {
+      "file": "assets/02db5813500287b7f69f0dc107c8662f9d8855d0728d6a307f879c42c092e8bb.mp4",
+      "sha256": "02db5813500287b7f69f0dc107c8662f9d8855d0728d6a307f879c42c092e8bb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M05-14": {
+      "file": "assets/1ec8dea4244d18860fa77f48c13a6f94e4166b589b85d600edfe4e7e70fda63d.mp4",
+      "sha256": "1ec8dea4244d18860fa77f48c13a6f94e4166b589b85d600edfe4e7e70fda63d",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M04-15": {
+      "file": "assets/081b11d4bbe21c77b01ab47a56f8cbd80b150fcff23f5c52026aa30c83f73fdd.mp4",
+      "sha256": "081b11d4bbe21c77b01ab47a56f8cbd80b150fcff23f5c52026aa30c83f73fdd",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-16": {
+      "file": "assets/0d510bd6223d5a7c6118b8a7fb5691f3e9b2fa41efcb7d492e7046a88fdefec5.mp4",
+      "sha256": "0d510bd6223d5a7c6118b8a7fb5691f3e9b2fa41efcb7d492e7046a88fdefec5",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M02-17": {
+      "file": "assets/4ced3573f7f3c0dcbe858375512efba2fa2436840195a7561b59de611904df6f.mp4",
+      "sha256": "4ced3573f7f3c0dcbe858375512efba2fa2436840195a7561b59de611904df6f",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M06-18": {
+      "file": "assets/fec8bb5a7a6a7bae44785b46bd6b5f75deb50f699abc95aa8b99a5168c0f456c.mp4",
+      "sha256": "fec8bb5a7a6a7bae44785b46bd6b5f75deb50f699abc95aa8b99a5168c0f456c",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M06-19": {
+      "file": "assets/68705b1959f43c1b70f2d0c42f0af5d3f50dc6e91cdf0e1ab83efa8f35a98ec1.mp4",
+      "sha256": "68705b1959f43c1b70f2d0c42f0af5d3f50dc6e91cdf0e1ab83efa8f35a98ec1",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M07-20": {
+      "file": "assets/8d14aeb2c5a9b3a1be5b638d38a4e1d49940e9f006964a3271cee3f32c911554.mp4",
+      "sha256": "8d14aeb2c5a9b3a1be5b638d38a4e1d49940e9f006964a3271cee3f32c911554",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M07-21": {
+      "file": "assets/3b103ee82957ab26fa0d6f89282780f5ecfd5c99bdfda15c930892190ce60f95.mp4",
+      "sha256": "3b103ee82957ab26fa0d6f89282780f5ecfd5c99bdfda15c930892190ce60f95",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M08-22": {
+      "file": "assets/d3f09cd62e66375a06d431bfb3839b3948e1cbbe533a38040f9c16d7f41aaaad.mp4",
+      "sha256": "d3f09cd62e66375a06d431bfb3839b3948e1cbbe533a38040f9c16d7f41aaaad",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M11-23": {
+      "file": "assets/32598e4f623d6738560cb7f75a1a15c809406775fe90b394b8e9da594292349a.mp4",
+      "sha256": "32598e4f623d6738560cb7f75a1a15c809406775fe90b394b8e9da594292349a",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M11-24": {
+      "file": "assets/aabd3af55980ac88876af618e6c734adc38218c0f3d77f6fd79a8362535629e1.mp4",
+      "sha256": "aabd3af55980ac88876af618e6c734adc38218c0f3d77f6fd79a8362535629e1",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M11-25": {
+      "file": "assets/c53841e14afa1ce54c97d9f8e45c963567a569ca1e6ace02ae8aad6415b34a8a.mp4",
+      "sha256": "c53841e14afa1ce54c97d9f8e45c963567a569ca1e6ace02ae8aad6415b34a8a",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-26": {
+      "file": "assets/b7f16a6742801be9e80b07a16d6561f8906d14a53d1c8e0da6a2f83736100537.mp4",
+      "sha256": "b7f16a6742801be9e80b07a16d6561f8906d14a53d1c8e0da6a2f83736100537",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-27": {
+      "file": "assets/483351617b165f606f4db86934da0c367931d054fc051d02d66e0e47092ce3ed.mp4",
+      "sha256": "483351617b165f606f4db86934da0c367931d054fc051d02d66e0e47092ce3ed",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M12-28": {
+      "file": "assets/f6d7bcb453b3881115305b06e4209401c84fce96491686c925d6c910da76c4e5.mp4",
+      "sha256": "f6d7bcb453b3881115305b06e4209401c84fce96491686c925d6c910da76c4e5",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M10-29": {
+      "file": "assets/4c9d6e2c0e273ce7bc26af51b7d0bb1aa080dd10199b306ecb9050fc3f7305c9.mp4",
+      "sha256": "4c9d6e2c0e273ce7bc26af51b7d0bb1aa080dd10199b306ecb9050fc3f7305c9",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M11-30": {
+      "file": "assets/7705ad894c08bb6e0c669feff729a056e68f40600d58d0f3e2afa357ed179961.mp4",
+      "sha256": "7705ad894c08bb6e0c669feff729a056e68f40600d58d0f3e2afa357ed179961",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M12-31": {
+      "file": "assets/0b0e3ed558bdc9555d6204eec00e4266bc432f3fdaa582b324015cb7df18322a.mp4",
+      "sha256": "0b0e3ed558bdc9555d6204eec00e4266bc432f3fdaa582b324015cb7df18322a",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M12-32": {
+      "file": "assets/88942e5279d6cdd3308bdf3f9a232347eee6c0767904a91deea82a7e433a64d4.mp4",
+      "sha256": "88942e5279d6cdd3308bdf3f9a232347eee6c0767904a91deea82a7e433a64d4",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M12-33": {
+      "file": "assets/1100c3f90ae118b4c6c787ffe88e4c8ebdb1a6756899491615798e270b08bba5.mp4",
+      "sha256": "1100c3f90ae118b4c6c787ffe88e4c8ebdb1a6756899491615798e270b08bba5",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M12-34": {
+      "file": "assets/d28e93271f47c6511afe9c19d6a6e2b6086b03c406667b6c02159aed91df074f.mp4",
+      "sha256": "d28e93271f47c6511afe9c19d6a6e2b6086b03c406667b6c02159aed91df074f",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "AudioNarration": {
+      "file": "assets/3bb6fe66450d5f07f5c3194450020723f1ed77e9afbc49669021a65325894912.wav",
+      "sha256": "3bb6fe66450d5f07f5c3194450020723f1ed77e9afbc49669021a65325894912",
+      "source": "Private production stem",
+      "provider": "local",
+      "rights": "User voice and existing original Sound assets from Tripartite Struggle",
+      "scope": "private",
+      "state": "draft"
+    },
+    "AudioScore": {
+      "file": "assets/d338b4a283c1349b9e10d95dd2072aae90d71d416444e080f5e316a4ed6f7eaa.wav",
+      "sha256": "d338b4a283c1349b9e10d95dd2072aae90d71d416444e080f5e316a4ed6f7eaa",
+      "source": "Private production stem",
+      "provider": "local",
+      "rights": "User voice and existing original Sound assets from Tripartite Struggle",
+      "scope": "private",
+      "state": "draft"
+    },
+    "AudioEffects": {
+      "file": "assets/13aaf5a37b09ed964b8b2e5e21eceb58f16e750a18ef003c05a53d6f359fe99b.wav",
+      "sha256": "13aaf5a37b09ed964b8b2e5e21eceb58f16e750a18ef003c05a53d6f359fe99b",
+      "source": "Private production stem",
+      "provider": "local",
+      "rights": "User voice and existing original Sound assets from Tripartite Struggle",
+      "scope": "private",
+      "state": "draft"
+    }
+  },
+  "audio": {
+    "voice": {
+      "role": "voice",
+      "asset": "AudioNarration",
+      "anchor": "M01-01",
+      "offset": 0,
+      "trim": 0,
+      "gain": 0.83
+    },
+    "music": {
+      "role": "music",
+      "asset": "AudioScore",
+      "anchor": "M01-01",
+      "offset": 0,
+      "trim": 0,
+      "gain": 1
+    },
+    "effect": {
+      "role": "effect",
+      "asset": "AudioEffects",
+      "anchor": "M01-01",
+      "offset": 0,
+      "trim": 0,
+      "gain": 1
+    }
+  },
+  "decisions": {},
+  "qa": {
+    "map_review": {
+      "file": "Indosphere_Map_Review.mp4",
+      "sha256": "a3282e4763ae552d14b8a84c4a4b9d88c0f48fac290e4b11709a44944c51d32d",
+      "checks": {
+        "size": true,
+        "aspect": true,
+        "fps": true,
+        "frames": true,
+        "duration": true,
+        "sync": true,
+        "black": true,
+        "peak": true,
+        "audible": true,
+        "decode": true
+      },
+      "black": [],
+      "peakDb": "-1.432849",
+      "seconds": "178.500000",
+      "frames": "5355",
+      "passed": true
+    }
+  },
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "The Indosphere: How India Shaped Southeast Asia",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 5355
+}

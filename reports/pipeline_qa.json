@@ -1,0 +1,21 @@
+{
+  "file": "Indosphere_Map_Review.mp4",
+  "sha256": "a3282e4763ae552d14b8a84c4a4b9d88c0f48fac290e4b11709a44944c51d32d",
+  "checks": {
+    "size": true,
+    "aspect": true,
+    "fps": true,
+    "frames": true,
+    "duration": true,
+    "sync": true,
+    "black": true,
+    "peak": true,
+    "audible": true,
+    "decode": true
+  },
+  "black": [],
+  "peakDb": "-1.432849",
+  "seconds": "178.500000",
+  "frames": "5355",
+  "passed": true
+}

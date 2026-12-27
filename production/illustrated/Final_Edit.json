@@ -1,0 +1,913 @@
+{
+  "fps": 30,
+  "frames": 5355,
+  "size": [
+    1080,
+    1920
+  ],
+  "maps": "production/timeline.json",
+  "subtitles": "subtitles/English.ass",
+  "audio": "outputs/Indosphere_Mix.wav",
+  "illustrations": [
+    {
+      "id": 1,
+      "scene": "Bay of Bengal trade",
+      "file": "assets/images/chatgpt_generated/01-bay-of-bengal-trade.png",
+      "start": 448,
+      "end": 579,
+      "main_map": "M01-03",
+      "bytes": 2953896,
+      "crc32": "18484637",
+      "fade_in": [
+        439,
+        458
+      ],
+      "fade_out": [
+        569,
+        588
+      ],
+      "zoom": [
+        1.024,
+        1.091
+      ],
+      "travel": [
+        -19,
+        -15
+      ],
+      "depth": [
+        -10,
+        6
+      ],
+      "matte": [
+        0,
+        255,
+        31,
+        277,
+        78,
+        282,
+        86,
+        319,
+        107,
+        355,
+        170,
+        333,
+        216,
+        337
+      ],
+      "locator": false
+    },
+    {
+      "id": 2,
+      "scene": "Monk and Brahmin at sea",
+      "file": "assets/images/chatgpt_generated/02-monk-and-brahmin-at-sea.png",
+      "start": 640,
+      "end": 760,
+      "main_map": "M01-04",
+      "bytes": 2962092,
+      "crc32": "309168c2",
+      "fade_in": [
+        631,
+        650
+      ],
+      "fade_out": [
+        756,
+        772
+      ],
+      "zoom": [
+        1.075,
+        1.035
+      ],
+      "travel": [
+        14,
+        51
+      ],
+      "depth": [
+        9,
+        7
+      ],
+      "matte": [
+        0,
+        331,
+        91,
+        320,
+        150,
+        308,
+        216,
+        298
+      ],
+      "locator": true
+    },
+    {
+      "id": 5,
+      "scene": "Cham stone carver",
+      "file": "assets/images/chatgpt_generated/05-cham-stone-carver.png",
+      "start": 767,
+      "end": 868,
+      "main_map": "M03-05",
+      "bytes": 2835044,
+      "crc32": "678e6036",
+      "fade_in": [
+        756,
+        772
+      ],
+      "fade_out": [
+        858,
+        877
+      ],
+      "zoom": [
+        1.031,
+        1.082
+      ],
+      "travel": [
+        -26,
+        -11
+      ],
+      "depth": [
+        -11,
+        2
+      ],
+      "matte": [
+        0,
+        310,
+        85,
+        326,
+        95,
+        345,
+        111,
+        347,
+        114,
+        323,
+        160,
+        314,
+        216,
+        329
+      ],
+      "locator": false
+    },
+    {
+      "id": 4,
+      "scene": "Mulavarman at Kutai",
+      "file": "assets/images/chatgpt_generated/04-mulavarman-at-kutai.png",
+      "start": 1054,
+      "end": 1184,
+      "main_map": "M02-06",
+      "bytes": 2808535,
+      "crc32": "d4173eba",
+      "fade_in": [
+        1045,
+        1064
+      ],
+      "fade_out": [
+        1180,
+        1196
+      ],
+      "zoom": [
+        1.07,
+        1.032
+      ],
+      "travel": [
+        31,
+        -15
+      ],
+      "depth": [
+        13,
+        5
+      ],
+      "matte": [
+        0,
+        275,
+        17,
+        266,
+        36,
+        276,
+        46,
+        270,
+        55,
+        249,
+        75,
+        245,
+        89,
+        250,
+        89,
+        268,
+        82,
+        287,
+        109,
+        307,
+        119,
+        337,
+        150,
+        327,
+        151,
+        296,
+        158,
+        279,
+        173,
+        272,
+        191,
+        277,
+        201,
+        295,
+        216,
+        306
+      ],
+      "locator": true
+    },
+    {
+      "id": 3,
+      "scene": "Funan court",
+      "file": "assets/images/chatgpt_generated/03-funan-court.png",
+      "start": 1191,
+      "end": 1285,
+      "main_map": "M02-07",
+      "bytes": 2974753,
+      "crc32": "31fe34a1",
+      "fade_in": [
+        1180,
+        1196
+      ],
+      "fade_out": [
+        1275,
+        1294
+      ],
+      "zoom": [
+        1.03,
+        1.085
+      ],
+      "travel": [
+        -16,
+        -31
+      ],
+      "depth": [
+        -12,
+        4
+      ],
+      "matte": [
+        0,
+        285,
+        47,
+        289,
+        95,
+        302,
+        216,
+        321
+      ],
+      "locator": false
+    },
+    {
+      "id": 6,
+      "scene": "Pyu Buddhist procession",
+      "file": "assets/images/chatgpt_generated/06-pyu-buddhist-procession.png",
+      "start": 1681,
+      "end": 1768,
+      "main_map": "M04-10",
+      "bytes": 3090248,
+      "crc32": "7885d606",
+      "fade_in": [
+        1672,
+        1691
+      ],
+      "fade_out": [
+        1758,
+        1777
+      ],
+      "zoom": [
+        1.067,
+        1.034
+      ],
+      "travel": [
+        -36,
+        11
+      ],
+      "depth": [
+        -13,
+        6
+      ],
+      "matte": [
+        0,
+        286,
+        34,
+        309,
+        90,
+        316,
+        123,
+        333,
+        216,
+        360
+      ],
+      "locator": true
+    },
+    {
+      "id": 7,
+      "scene": "Jayavarman II",
+      "file": "assets/images/chatgpt_generated/07-jayavarman-ii.png",
+      "start": 1990,
+      "end": 2090,
+      "main_map": "M05-13",
+      "bytes": 2809018,
+      "crc32": "4f9d5dc9",
+      "fade_in": [
+        1981,
+        2000
+      ],
+      "fade_out": [
+        2080,
+        2099
+      ],
+      "zoom": [
+        1.091,
+        1.022
+      ],
+      "travel": [
+        15,
+        26
+      ],
+      "depth": [
+        12,
+        6
+      ],
+      "matte": [
+        0,
+        331,
+        53,
+        313,
+        90,
+        335,
+        139,
+        335,
+        145,
+        327,
+        216,
+        337
+      ],
+      "locator": true
+    },
+    {
+      "id": 8,
+      "scene": "Angkor Wat construction",
+      "file": "assets/images/chatgpt_generated/08-angkor-wat-construction.png",
+      "start": 2156,
+      "end": 2256,
+      "main_map": "M05-14",
+      "bytes": 3347558,
+      "crc32": "2676ef26",
+      "fade_in": [
+        2147,
+        2166
+      ],
+      "fade_out": [
+        2248,
+        2264
+      ],
+      "zoom": [
+        1.061,
+        1.024
+      ],
+      "travel": [
+        -9,
+        68
+      ],
+      "depth": [
+        -5,
+        12
+      ],
+      "matte": [
+        0,
+        322,
+        44,
+        328,
+        55,
+        357,
+        85,
+        349,
+        96,
+        360,
+        140,
+        369,
+        159,
+        372,
+        170,
+        347,
+        216,
+        338
+      ],
+      "locator": true
+    },
+    {
+      "id": 9,
+      "scene": "Jayavarman VII at Bayon",
+      "file": "assets/images/chatgpt_generated/09-jayavarman-vii-at-bayon.png",
+      "start": 2256,
+      "end": 2329,
+      "main_map": "M05-14",
+      "bytes": 2961011,
+      "crc32": "8dde67c8",
+      "fade_in": [
+        2248,
+        2264
+      ],
+      "fade_out": [
+        2319,
+        2339
+      ],
+      "zoom": [
+        1.023,
+        1.068
+      ],
+      "travel": [
+        12,
+        24
+      ],
+      "depth": [
+        8,
+        4
+      ],
+      "matte": [
+        0,
+        319,
+        70,
+        317,
+        111,
+        314,
+        126,
+        297,
+        176,
+        290,
+        216,
+        298
+      ],
+      "locator": true
+    },
+    {
+      "id": 10,
+      "scene": "Srivijaya harbour",
+      "file": "assets/images/chatgpt_generated/10-srivijaya-harbour.png",
+      "start": 2950,
+      "end": 3035,
+      "main_map": "M06-18",
+      "bytes": 3114702,
+      "crc32": "78ede43d",
+      "fade_in": [
+        2941,
+        2960
+      ],
+      "fade_out": [
+        3027,
+        3043
+      ],
+      "zoom": [
+        1.03,
+        1.084
+      ],
+      "travel": [
+        22,
+        13
+      ],
+      "depth": [
+        12,
+        3
+      ],
+      "matte": [
+        0,
+        296,
+        51,
+        303,
+        95,
+        313,
+        170,
+        308,
+        189,
+        330,
+        216,
+        341
+      ],
+      "locator": false
+    },
+    {
+      "id": 11,
+      "scene": "Balaputradeva\u2019s gift",
+      "file": "assets/images/chatgpt_generated/11-balaputradevas-gift.png",
+      "start": 3035,
+      "end": 3134,
+      "main_map": "M06-19",
+      "bytes": 2729891,
+      "crc32": "96468eb7",
+      "fade_in": [
+        3027,
+        3043
+      ],
+      "fade_out": [
+        3124,
+        3143
+      ],
+      "zoom": [
+        1.025,
+        1.083
+      ],
+      "travel": [
+        -19,
+        -8
+      ],
+      "depth": [
+        -9,
+        2
+      ],
+      "matte": [
+        0,
+        297,
+        216,
+        297
+      ],
+      "locator": false
+    },
+    {
+      "id": 12,
+      "scene": "Borobudur",
+      "file": "assets/images/chatgpt_generated/12-borobudur.png",
+      "start": 3219,
+      "end": 3310,
+      "main_map": "M07-20",
+      "bytes": 2934449,
+      "crc32": "389ac4c2",
+      "fade_in": [
+        3210,
+        3229
+      ],
+      "fade_out": [
+        3302,
+        3318
+      ],
+      "zoom": [
+        1.07,
+        1.022
+      ],
+      "travel": [
+        -9,
+        59
+      ],
+      "depth": [
+        -7,
+        11
+      ],
+      "matte": [
+        0,
+        286,
+        29,
+        293,
+        36,
+        318,
+        70,
+        326,
+        143,
+        316,
+        177,
+        310,
+        180,
+        293,
+        216,
+        287
+      ],
+      "locator": true
+    },
+    {
+      "id": 13,
+      "scene": "Prambanan",
+      "file": "assets/images/chatgpt_generated/13-prambanan.png",
+      "start": 3310,
+      "end": 3376,
+      "main_map": "M07-20",
+      "bytes": 2973372,
+      "crc32": "66150c60",
+      "fade_in": [
+        3302,
+        3318
+      ],
+      "fade_out": [
+        3370,
+        3386
+      ],
+      "zoom": [
+        1.022,
+        1.056
+      ],
+      "travel": [
+        8,
+        21
+      ],
+      "depth": [
+        5,
+        9
+      ],
+      "matte": [
+        0,
+        350,
+        51,
+        350,
+        56,
+        334,
+        88,
+        331,
+        93,
+        316,
+        146,
+        310,
+        151,
+        291,
+        204,
+        282,
+        216,
+        268
+      ],
+      "locator": true
+    },
+    {
+      "id": 15,
+      "scene": "Majapahit court",
+      "file": "assets/images/chatgpt_generated/15-majapahit-court.png",
+      "start": 3381,
+      "end": 3463,
+      "main_map": "M07-21",
+      "bytes": 2840634,
+      "crc32": "7228336e",
+      "fade_in": [
+        3370,
+        3386
+      ],
+      "fade_out": [
+        3454,
+        3484
+      ],
+      "zoom": [
+        1.028,
+        1.085
+      ],
+      "travel": [
+        -17,
+        15
+      ],
+      "depth": [
+        -11,
+        4
+      ],
+      "matte": [
+        0,
+        144,
+        16,
+        139,
+        18,
+        204,
+        34,
+        197,
+        53,
+        199,
+        58,
+        219,
+        52,
+        244,
+        42,
+        252,
+        71,
+        266,
+        80,
+        287,
+        89,
+        332,
+        86,
+        343,
+        216,
+        379
+      ],
+      "locator": true
+    },
+    {
+      "id": 14,
+      "scene": "Chola expedition",
+      "file": "assets/images/chatgpt_generated/14-chola-expedition.png",
+      "start": 3518,
+      "end": 3608,
+      "main_map": "M08-22",
+      "bytes": 3117851,
+      "crc32": "d41e1142",
+      "fade_in": [
+        3509,
+        3528
+      ],
+      "fade_out": [
+        3599,
+        3621
+      ],
+      "zoom": [
+        1.035,
+        1.081
+      ],
+      "travel": [
+        -24,
+        -24
+      ],
+      "depth": [
+        -10,
+        4
+      ],
+      "matte": [
+        0,
+        114,
+        20,
+        119,
+        28,
+        138,
+        40,
+        153,
+        50,
+        164,
+        45,
+        190,
+        39,
+        201,
+        36,
+        207,
+        47,
+        221,
+        53,
+        243,
+        80,
+        268,
+        84,
+        288,
+        113,
+        339,
+        100,
+        358,
+        69,
+        331,
+        47,
+        318,
+        36,
+        334,
+        0,
+        358
+      ],
+      "locator": true
+    },
+    {
+      "id": 17,
+      "scene": "Wayang kulit",
+      "file": "assets/images/chatgpt_generated/17-wayang-kulit.png",
+      "start": 4352,
+      "end": 4420,
+      "main_map": "M12-28",
+      "bytes": 2590294,
+      "crc32": "abef51c5",
+      "fade_in": [
+        4343,
+        4362
+      ],
+      "fade_out": [
+        4412,
+        4428
+      ],
+      "zoom": [
+        1.061,
+        1.026
+      ],
+      "travel": [
+        -29,
+        12
+      ],
+      "depth": [
+        -8,
+        5
+      ],
+      "matte": [
+        0,
+        310,
+        42,
+        316,
+        67,
+        314,
+        86,
+        329,
+        133,
+        348,
+        160,
+        354,
+        179,
+        326,
+        216,
+        319
+      ],
+      "locator": true
+    },
+    {
+      "id": 16,
+      "scene": "Thai Khon",
+      "file": "assets/images/chatgpt_generated/16-thai-khon.png",
+      "start": 4420,
+      "end": 4470,
+      "main_map": "M12-28",
+      "bytes": 2791078,
+      "crc32": "6fe32ad5",
+      "fade_in": [
+        4412,
+        4428
+      ],
+      "fade_out": [
+        4460,
+        4484
+      ],
+      "zoom": [
+        1.018,
+        1.055
+      ],
+      "travel": [
+        -12,
+        -11
+      ],
+      "depth": [
+        -7,
+        4
+      ],
+      "matte": [
+        0,
+        262,
+        21,
+        271,
+        30,
+        286,
+        37,
+        298,
+        57,
+        309,
+        76,
+        304,
+        91,
+        316,
+        101,
+        295,
+        112,
+        292,
+        126,
+        297,
+        134,
+        318,
+        151,
+        317,
+        164,
+        294,
+        182,
+        285,
+        197,
+        285,
+        216,
+        269
+      ],
+      "locator": true
+    },
+    {
+      "id": 18,
+      "scene": "Hindu Bali",
+      "file": "assets/images/chatgpt_generated/18-hindu-bali.png",
+      "start": 4673,
+      "end": 4762,
+      "main_map": "M12-31",
+      "bytes": 3126396,
+      "crc32": "7662c2ee",
+      "fade_in": [
+        4663,
+        4682
+      ],
+      "fade_out": [
+        4751,
+        4771
+      ],
+      "zoom": [
+        1.031,
+        1.085
+      ],
+      "travel": [
+        -29,
+        -41
+      ],
+      "depth": [
+        -8,
+        4
+      ],
+      "matte": [
+        0,
+        349,
+        41,
+        353,
+        86,
+        335,
+        109,
+        325,
+        119,
+        303,
+        178,
+        299,
+        216,
+        301
+      ],
+      "locator": true
+    }
+  ]
+}

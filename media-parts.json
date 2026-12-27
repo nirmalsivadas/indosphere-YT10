@@ -1,0 +1,311 @@
+{
+  "assets/081b11d4bbe21c77b01ab47a56f8cbd80b150fcff23f5c52026aa30c83f73fdd.mp4": {
+    "size": 11702422,
+    "sha256": "081b11d4bbe21c77b01ab47a56f8cbd80b150fcff23f5c52026aa30c83f73fdd",
+    "parts": [
+      "media-parts/ca774f1f3194f3543bbbb9aa41bd3bb1a1861941.part",
+      "media-parts/5aeaad7a70a7196da07d5b2035d64af210a83626.part"
+    ]
+  },
+  "assets/0d510bd6223d5a7c6118b8a7fb5691f3e9b2fa41efcb7d492e7046a88fdefec5.mp4": {
+    "size": 9339417,
+    "sha256": "0d510bd6223d5a7c6118b8a7fb5691f3e9b2fa41efcb7d492e7046a88fdefec5",
+    "parts": [
+      "media-parts/6a12518a94da450b73868233beb9b2fbcacd1e3c.part",
+      "media-parts/4088d7bc43917f0cc0cd3bab87a5a839a3198a0c.part"
+    ]
+  },
+  "assets/1100c3f90ae118b4c6c787ffe88e4c8ebdb1a6756899491615798e270b08bba5.mp4": {
+    "size": 13706688,
+    "sha256": "1100c3f90ae118b4c6c787ffe88e4c8ebdb1a6756899491615798e270b08bba5",
+    "parts": [
+      "media-parts/4a431dd7a63ebea913e4d74b19df18fa1016e0a3.part",
+      "media-parts/01249c669c2a7e19bd0d9ef60cefd0fe48ba191d.part"
+    ]
+  },
+  "assets/13aaf5a37b09ed964b8b2e5e21eceb58f16e750a18ef003c05a53d6f359fe99b.wav": {
+    "size": 34272044,
+    "sha256": "13aaf5a37b09ed964b8b2e5e21eceb58f16e750a18ef003c05a53d6f359fe99b",
+    "parts": [
+      "media-parts/41ad578f9495623f7df2e55dad028f06c1098577.part",
+      "media-parts/f6f3189a3f06d6c5c6b88c4ea6ed979ac6ab7482.part",
+      "media-parts/cf40f4120f37656f8a6c4122043a960aa3f9685f.part",
+      "media-parts/0ecf5d4642f3fc45fca2a94c9decfd69e0d4c8e3.part",
+      "media-parts/27ed7028f85a2853ff20b85e347375bf5e321897.part"
+    ]
+  },
+  "assets/1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c.mp4": {
+    "size": 9855237,
+    "sha256": "1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c",
+    "parts": [
+      "media-parts/247d4d1472f7f4a63d2778006b31b7139a5cbbb6.part",
+      "media-parts/dc93fae136e79f503bf923a36ee2e8d5541c536c.part"
+    ]
+  },
+  "assets/3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157.mp4": {
+    "size": 17071596,
+    "sha256": "3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157",
+    "parts": [
+      "media-parts/442a21e67988b473cb0df695120f3223cadab499.part",
+      "media-parts/9d83b28819dde13ecaba5dca56c8681db9199174.part",
+      "media-parts/fb4f552671bb3c66b3f1018207efe913c6dec357.part"
+    ]
+  },
+  "assets/3bb6fe66450d5f07f5c3194450020723f1ed77e9afbc49669021a65325894912.wav": {
+    "size": 17136044,
+    "sha256": "3bb6fe66450d5f07f5c3194450020723f1ed77e9afbc49669021a65325894912",
+    "parts": [
+      "media-parts/fa2cb822ee7c8ac52f2b0926349cf1dc8ffd78c0.part",
+      "media-parts/d9c1319cedb80ba1ffbafb17d6fcda0159bd30cc.part",
+      "media-parts/928376f321678ddd1b04b13d9f3ba77d133a9e2f.part"
+    ]
+  },
+  "assets/483351617b165f606f4db86934da0c367931d054fc051d02d66e0e47092ce3ed.mp4": {
+    "size": 9978100,
+    "sha256": "483351617b165f606f4db86934da0c367931d054fc051d02d66e0e47092ce3ed",
+    "parts": [
+      "media-parts/5179f63333216ace2226ff3e8fa80cc677b8dc91.part",
+      "media-parts/d2f9a5248d0104d33993f137749fcf132e3d257b.part"
+    ]
+  },
+  "assets/59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a.mp4": {
+    "size": 18850450,
+    "sha256": "59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a",
+    "parts": [
+      "media-parts/973f0b46da7aa922a7ee51cc716b3ca74c142914.part",
+      "media-parts/6542b922b40b3ea3e16c2ad1cea9c0cae2ca1a99.part",
+      "media-parts/81c9a890e663ae7510abeb58c0b2f98ea60be40e.part"
+    ]
+  },
+  "assets/68705b1959f43c1b70f2d0c42f0af5d3f50dc6e91cdf0e1ab83efa8f35a98ec1.mp4": {
+    "size": 12266555,
+    "sha256": "68705b1959f43c1b70f2d0c42f0af5d3f50dc6e91cdf0e1ab83efa8f35a98ec1",
+    "parts": [
+      "media-parts/50ca7d7aa8a34eae3f1db4600bf93726d6167cae.part",
+      "media-parts/f6add7ea1c70aa77032a2c3ec655e01cd01a46c4.part"
+    ]
+  },
+  "assets/88942e5279d6cdd3308bdf3f9a232347eee6c0767904a91deea82a7e433a64d4.mp4": {
+    "size": 10035782,
+    "sha256": "88942e5279d6cdd3308bdf3f9a232347eee6c0767904a91deea82a7e433a64d4",
+    "parts": [
+      "media-parts/ee5a6f667f0aa9ab74af1b90de39aa8830f96d9a.part",
+      "media-parts/768bfe04dc9b88f5526f81dc54113e75d1e55c77.part"
+    ]
+  },
+  "assets/b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb.mp4": {
+    "size": 12212933,
+    "sha256": "b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb",
+    "parts": [
+      "media-parts/b6168ced3cad59b0478aad611706d9be7deae6ba.part",
+      "media-parts/4aa144785794a73c7f5e585c61a76bd1181bfd6b.part"
+    ]
+  },
+  "assets/b7f16a6742801be9e80b07a16d6561f8906d14a53d1c8e0da6a2f83736100537.mp4": {
+    "size": 10101801,
+    "sha256": "b7f16a6742801be9e80b07a16d6561f8906d14a53d1c8e0da6a2f83736100537",
+    "parts": [
+      "media-parts/ca43a2468a722f41f80eafffec1011fadb67f88c.part",
+      "media-parts/8077039b48e158f3baa806ba77c3cfb77e5a7924.part"
+    ]
+  },
+  "assets/b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee.mp4": {
+    "size": 18638953,
+    "sha256": "b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee",
+    "parts": [
+      "media-parts/6acc5796842184d42ebb86c029d114b33b89df22.part",
+      "media-parts/facae0ecfcd49f6317b2d9b649f9455f18d621f5.part",
+      "media-parts/d923aeef3d11f87131ed8d94ef682bcb5b6602df.part"
+    ]
+  },
+  "assets/c53841e14afa1ce54c97d9f8e45c963567a569ca1e6ace02ae8aad6415b34a8a.mp4": {
+    "size": 8084311,
+    "sha256": "c53841e14afa1ce54c97d9f8e45c963567a569ca1e6ace02ae8aad6415b34a8a",
+    "parts": [
+      "media-parts/23b0fcc4245c64c1dd39495f47b55f697e9b8f9a.part",
+      "media-parts/f9b61397265add9d4a6e8fc0d127acec2cc43013.part"
+    ]
+  },
+  "assets/d28e93271f47c6511afe9c19d6a6e2b6086b03c406667b6c02159aed91df074f.mp4": {
+    "size": 18099691,
+    "sha256": "d28e93271f47c6511afe9c19d6a6e2b6086b03c406667b6c02159aed91df074f",
+    "parts": [
+      "media-parts/6d0b0323284b323922bf92f98d16d0127fdf501a.part",
+      "media-parts/fcc66cb36c8c2aa2d0b785e7b813d898d1c86f9e.part",
+      "media-parts/4f0527352b03b08da76a40c45507250f17615740.part"
+    ]
+  },
+  "assets/d338b4a283c1349b9e10d95dd2072aae90d71d416444e080f5e316a4ed6f7eaa.wav": {
+    "size": 34272044,
+    "sha256": "d338b4a283c1349b9e10d95dd2072aae90d71d416444e080f5e316a4ed6f7eaa",
+    "parts": [
+      "media-parts/915e8d808515baa26f9b1fbc77651aa9fe9f8c5e.part",
+      "media-parts/afb9d8347ad0964dd2f4f9f80b8d5b416c630232.part",
+      "media-parts/bedb98f86cc2bcea642b19e8179964bba3147a23.part",
+      "media-parts/fc39be9f4d88e5f6e5e37cb8c44b91bb68442d4c.part",
+      "media-parts/bbf27aa2880aac0682019400ae5cd923cd174a75.part"
+    ]
+  },
+  "assets/d3f09cd62e66375a06d431bfb3839b3948e1cbbe533a38040f9c16d7f41aaaad.mp4": {
+    "size": 7737248,
+    "sha256": "d3f09cd62e66375a06d431bfb3839b3948e1cbbe533a38040f9c16d7f41aaaad",
+    "parts": [
+      "media-parts/a17af5e182d9ad828fc2319a3f09effdf19a842f.part",
+      "media-parts/fbbde16897e72f3caab37638dd5e27742e4b46c3.part"
+    ]
+  },
+  "assets/f6d7bcb453b3881115305b06e4209401c84fce96491686c925d6c910da76c4e5.mp4": {
+    "size": 8071507,
+    "sha256": "f6d7bcb453b3881115305b06e4209401c84fce96491686c925d6c910da76c4e5",
+    "parts": [
+      "media-parts/93ca1dab7dc09c7dc5a09bce7cf9c8d6e575d528.part",
+      "media-parts/5f49ff71d65f6fd89876832a0b1476bb42374c65.part"
+    ]
+  },
+  "outputs/Indosphere_Final.mp4": {
+    "size": 217902217,
+    "sha256": "ee50aec14c350489618690f5d389dbf2c6010b8dfc33ebb1400539908c74c440",
+    "parts": [
+      "media-parts/a59e6b9a7819a1fabc0c6b805cd458f4b8636035.part",
+      "media-parts/daa6dd2e01e01c326c013572650b7e5df820fdcc.part",
+      "media-parts/c23c25ca14b65bda21479170fdf3b04d232fe592.part",
+      "media-parts/3d5d49e71bfcdf3faa89201aadf03ec671bb9a9c.part",
+      "media-parts/1cb483d7fbbbf736048c838b5785cf18eee03c50.part",
+      "media-parts/f389839d8de3013ce10fcc56a337483ef4c5da72.part",
+      "media-parts/41578e8bb138dd4da4b7b00b9eba5ec738bbbb00.part",
+      "media-parts/4df0396d83758ef2dd46a6c48d5679d9a9973f46.part",
+      "media-parts/303c14f38c71b2a72b252970137478eb2ca6524f.part",
+      "media-parts/30a344983ff37f9b2bc687385f52a66c3e4203b4.part",
+      "media-parts/ed5ab08753813e3d2a6540ef10924d6cbf69e948.part",
+      "media-parts/3e789b96bea589b65adc7a0c324c375845aafea5.part",
+      "media-parts/84809a35517984d38fd9030a1591a85d567f1122.part",
+      "media-parts/7222ad2ce91e33e26a6a6a60825c3e2f67f514a0.part",
+      "media-parts/3ba527746b62b192cc9cab3eae4849d9f384353e.part",
+      "media-parts/176713d32b07a4d90e417192e61a9ffd23b00a32.part",
+      "media-parts/5df22ab98e92c6b5115106f8c1ccbb6581be08a1.part",
+      "media-parts/340a13cfdcaacdf19f886f4acc8da33eabb7bf9d.part",
+      "media-parts/5b2fe94af2998f5f5ac2ae1ec2bf29884dac6c7b.part",
+      "media-parts/b16f136b9efac4ac20be109a057ef862d040e1c5.part",
+      "media-parts/31889dcc65ffde045319234e2403652dc8b3d7fd.part",
+      "media-parts/3be5f11fc3b192898c454820b6c136117c563094.part",
+      "media-parts/083b34de7d062719c7a19f9806c55e29c791657f.part",
+      "media-parts/8fb2d69d8823970a10d933cd951fb5edeedcb97e.part",
+      "media-parts/fb08cb7ff9e554895b6b30c3c9552fecb5751c15.part",
+      "media-parts/5b4975011d04d616d627529a7757fc6076003cff.part",
+      "media-parts/7b1bea586325d53abceb32c16314936834f289de.part",
+      "media-parts/17e495b00c907e6717cea4ef2d7fa7129ef62cc5.part",
+      "media-parts/29a735bc76474a32024848e602573a1d1f1b2973.part",
+      "media-parts/aee46f6bbe6f6a131dce24981aac5d330da0fdef.part",
+      "media-parts/9e2dc2c8ba2c13709d05806b04a17aca9c7d20d0.part"
+    ]
+  },
+  "outputs/Indosphere_Final_Mix.wav": {
+    "size": 51408102,
+    "sha256": "f1e995f9696e76a9a362b3cb182897e390285f0c572d96d8b523add21cb8e9c9",
+    "parts": [
+      "media-parts/61ef100c90fe38dd95e83da27c85496d181ca7e7.part",
+      "media-parts/1f1d6a339a8ccecffc5c71338e30cda93a501cac.part",
+      "media-parts/6d0084972877c0f786f1ac9bd907d0b30d861631.part",
+      "media-parts/ea0efa7cf99e8b7614edca5078268c4668335a31.part",
+      "media-parts/924d978a4a4c12c72bf469b02cf967b039a9c4c6.part",
+      "media-parts/02a4d38546fa19775cf5688ce430910f2358c902.part",
+      "media-parts/54616291ddf375f94c9e66ea0514791c66d924fb.part",
+      "media-parts/d976741117a013ed8c3149f7e8e9d759a0dbdb87.part"
+    ]
+  },
+  "production/geo/relief.tif": {
+    "size": 12885399,
+    "sha256": "85cace3ce2e744f8c4a8f17f5da61febdba42782cb76b82614defd0ce5a81cdc",
+    "parts": [
+      "media-parts/c2dc7c434ff1b7a0ab4f50cd02189229c82e0feb.part",
+      "media-parts/56efbe06aac97a17f7ffef9e447bedde4169f981.part"
+    ]
+  },
+  "production/geo/source/SR_LR.tif": {
+    "size": 131322598,
+    "sha256": "a1eff0fafa6703413fc7d0d4eeb7ee32131c57b63ead5314d7a9f97bfce54711",
+    "parts": [
+      "media-parts/8218345b2e5c8e44d3636fa84123004f6fc7d6d7.part",
+      "media-parts/304b84c2ee856afe257d87d0dd8902cef6d9888e.part",
+      "media-parts/930f2fa21b505bc3b3e7045c490a0b107d2ee5fb.part",
+      "media-parts/f4b913b9a7be00ab86ae56425ca43c5c0cb31d3b.part",
+      "media-parts/57dc8db4518345623e1bea6aba22914666410385.part",
+      "media-parts/fe28b82cc170f7b414b9f236851931e27ef3c4bc.part",
+      "media-parts/446afe12d43bdbb8f7805ad98f8df38ac108f67c.part",
+      "media-parts/56a955ac839b9738a5fb69450655446b981fb830.part",
+      "media-parts/af3dd2ac0cc471c82d08d499ae7d06b727f38db6.part",
+      "media-parts/8c74299e94b73480f4ad597ef2d3b888bb79b31f.part",
+      "media-parts/c9656d1ba89e3c399024aaa77052a1937675416d.part",
+      "media-parts/ca86bd92274cd8f4dcb5c23af0581c3dab86ceaf.part",
+      "media-parts/c2fa5452e0f17db2513a43a761bc6bed811d30f7.part",
+      "media-parts/767a078e94399446f2f0b364b7eef5d476e5cdeb.part",
+      "media-parts/3d8b65153043937916a577a99ea530ec40e206ac.part",
+      "media-parts/ca9dff0f11a538ef07ec3091aad820a8e98ba7e1.part",
+      "media-parts/7fcb6fab83cc16742a03a9352dca031fb53cee23.part",
+      "media-parts/4fd0406841593f52c0f44bd469d10f77381ea95d.part",
+      "media-parts/aed693d5c29030a97b214e76e41b498385146379.part"
+    ]
+  },
+  "production/sound/Effects.wav": {
+    "size": 34272044,
+    "sha256": "13aaf5a37b09ed964b8b2e5e21eceb58f16e750a18ef003c05a53d6f359fe99b",
+    "parts": [
+      "media-parts/41ad578f9495623f7df2e55dad028f06c1098577.part",
+      "media-parts/f6f3189a3f06d6c5c6b88c4ea6ed979ac6ab7482.part",
+      "media-parts/cf40f4120f37656f8a6c4122043a960aa3f9685f.part",
+      "media-parts/0ecf5d4642f3fc45fca2a94c9decfd69e0d4c8e3.part",
+      "media-parts/27ed7028f85a2853ff20b85e347375bf5e321897.part"
+    ]
+  },
+  "production/sound/Mix.wav": {
+    "size": 34272044,
+    "sha256": "adb4ae9853a242aa9bb3b95a973a20b0063afe6676399432662c1ace0c34f91d",
+    "parts": [
+      "media-parts/8b9a9e25758f65f627115beb74d2c05a97eab11e.part",
+      "media-parts/fe3cb5a241acc53a045683b552e91c5fefdb1338.part",
+      "media-parts/8745ef2feada348efc5ad9292840db544e5189de.part",
+      "media-parts/4e182950378036a0f8d780ab59b2df7db31ec420.part",
+      "media-parts/be21b906a09df2bf7de783bba7683aaa1e0a4d35.part"
+    ]
+  },
+  "production/sound/music-177.1s-7526b8141d42.wav": {
+    "size": 34003244,
+    "sha256": "71a4dfefcb9c60d5a786b94c378c4afd23e0e9db82ef54a67d33605398a5c550",
+    "parts": [
+      "media-parts/04330d93a0e80fdea2c610dd1460ed7bb7d4efab.part",
+      "media-parts/0fd7e4ec9f398b01488724072d883476ea5cf6b5.part",
+      "media-parts/2f9d22f98e0761cadef79e42f0a478f3cc0fa35a.part",
+      "media-parts/ae9eeebefe49c0676f0b2bf8fb96df55293437b5.part",
+      "media-parts/aa60a17e86ba42c871cc5da059759a9b5f758ce3.part"
+    ]
+  },
+  "production/sound/music-88s-629fb95f5ab5.wav": {
+    "size": 16896044,
+    "sha256": "e87041a117f3b9bcdda17bdeaa00b9eb80965add6316c50ec395a5eac84ca896",
+    "parts": [
+      "media-parts/39f0784c3d4258b42fe15c003dd4f1ffde7dbaad.part",
+      "media-parts/9d9f03f863cfeb2ea48d524429e5de025f6e249a.part",
+      "media-parts/639068108c00f1573076343efeb4908ad4eee764.part"
+    ]
+  },
+  "production/sound/Narration.wav": {
+    "size": 17136044,
+    "sha256": "3bb6fe66450d5f07f5c3194450020723f1ed77e9afbc49669021a65325894912",
+    "parts": [
+      "media-parts/fa2cb822ee7c8ac52f2b0926349cf1dc8ffd78c0.part",
+      "media-parts/d9c1319cedb80ba1ffbafb17d6fcda0159bd30cc.part",
+      "media-parts/928376f321678ddd1b04b13d9f3ba77d133a9e2f.part"
+    ]
+  },
+  "production/sound/Score.wav": {
+    "size": 34272044,
+    "sha256": "d338b4a283c1349b9e10d95dd2072aae90d71d416444e080f5e316a4ed6f7eaa",
+    "parts": [
+      "media-parts/915e8d808515baa26f9b1fbc77651aa9fe9f8c5e.part",
+      "media-parts/afb9d8347ad0964dd2f4f9f80b8d5b416c630232.part",
+      "media-parts/bedb98f86cc2bcea642b19e8179964bba3147a23.part",
+      "media-parts/fc39be9f4d88e5f6e5e37cb8c44b91bb68442d4c.part",
+      "media-parts/bbf27aa2880aac0682019400ae5cd923cd174a75.part"
+    ]
+  }
+}

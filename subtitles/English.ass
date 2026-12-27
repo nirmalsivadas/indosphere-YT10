@@ -1,0 +1,94 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voice,Segoe UI,51,&H00FFFFFF,&H00FFFFFF,&H00150E09,&H90000000,-1,0,0,0,100,100,0,0,1,2,2,2,45,45,235,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.38,Voice,,0,0,0,,The Indosphere:
+Dialogue: 0,0:00:01.40,0:00:04.10,Voice,,0,0,0,,How India SHAPED\NSoutheast Asia.
+Dialogue: 0,0:00:04.13,0:00:05.62,Voice,,0,0,0,,Across Southeast Asia,
+Dialogue: 0,0:00:05.65,0:00:07.59,Voice,,0,0,0,,from Myanmar to\Nthe Philippines,
+Dialogue: 0,0:00:07.62,0:00:10.21,Voice,,0,0,0,,Indian ideas\Nreshaped kingdoms,
+Dialogue: 0,0:00:10.24,0:00:12.16,Voice,,0,0,0,,religions, scripts and art.
+Dialogue: 0,0:00:12.18,0:00:14.86,Voice,,0,0,0,,But this was NOT\Nan Indian conquest.
+Dialogue: 0,0:00:14.88,0:00:17.20,Voice,,0,0,0,,Local peoples adopted\Nand transformed
+Dialogue: 0,0:00:17.23,0:00:19.43,Voice,,0,0,0,,ideas arriving through\Ntrade and travel.
+Dialogue: 0,0:00:19.46,0:00:21.39,Voice,,0,0,0,,From the early centuries CE,
+Dialogue: 0,0:00:21.41,0:00:23.57,Voice,,0,0,0,,merchants, monks\Nand Brahmin scholars
+Dialogue: 0,0:00:23.59,0:00:25.39,Voice,,0,0,0,,crossed the Bay of Bengal.
+Dialogue: 0,0:00:25.41,0:00:28.36,Voice,,0,0,0,,Sanskrit became a language\Nof royal inscriptions;
+Dialogue: 0,0:00:28.38,0:00:29.85,Voice,,0,0,0,,Brahmi-derived scripts,
+Dialogue: 0,0:00:29.87,0:00:31.78,Voice,,0,0,0,,including southern\NPallava forms,
+Dialogue: 0,0:00:31.80,0:00:33.98,Voice,,0,0,0,,inspired local\Nwriting systems.
+Dialogue: 0,0:00:34.00,0:00:35.30,Voice,,0,0,0,,By the fourth century,
+Dialogue: 0,0:00:35.32,0:00:37.87,Voice,,0,0,0,,King Mulavarman’s\NSanskrit inscriptions
+Dialogue: 0,0:00:37.89,0:00:39.62,Voice,,0,0,0,,appeared at Kutai, Borneo.
+Dialogue: 0,0:00:39.65,0:00:42.74,Voice,,0,0,0,,On the mainland, Funan\Nflourished around the Mekong,
+Dialogue: 0,0:00:42.76,0:00:45.75,Voice,,0,0,0,,while Champa grew along\NVietnam’s central coast.
+Dialogue: 0,0:00:45.77,0:00:47.34,Voice,,0,0,0,,Pallava script traditions,
+Dialogue: 0,0:00:47.36,0:00:48.96,Voice,,0,0,0,,Chola maritime networks
+Dialogue: 0,0:00:48.99,0:00:51.98,Voice,,0,0,0,,and Pala Buddhist\Nmonasteries were major links;
+Dialogue: 0,0:00:52.00,0:00:55.30,Voice,,0,0,0,,Sri Lanka later helped\Ntransmit Theravada lineages.
+Dialogue: 0,0:00:55.33,0:00:56.25,Voice,,0,0,0,,In Myanmar,
+Dialogue: 0,0:00:56.27,0:00:58.66,Voice,,0,0,0,,the Pyu cities\Nembraced Buddhism;
+Dialogue: 0,0:00:58.69,0:00:59.96,Voice,,0,0,0,,under Anawrahta,
+Dialogue: 0,0:00:59.99,0:01:02.16,Voice,,0,0,0,,Pagan became\Na Theravada centre.
+Dialogue: 0,0:01:02.18,0:01:05.46,Voice,,0,0,0,,Mon Dvaravati spread\NBuddhist art in Thailand.
+Dialogue: 0,0:01:05.48,0:01:06.48,Voice,,0,0,0,,In Cambodia,
+Dialogue: 0,0:01:06.50,0:01:08.56,Voice,,0,0,0,,Jayavarman the Second\Ntraditionally
+Dialogue: 0,0:01:08.58,0:01:10.50,Voice,,0,0,0,,marks the beginning\Nof Angkor's royal age
+Dialogue: 0,0:01:10.52,0:01:12.07,Voice,,0,0,0,,around 802.
+Dialogue: 0,0:01:12.09,0:01:13.82,Voice,,0,0,0,,Under Suryavarman the Second,
+Dialogue: 0,0:01:13.84,0:01:15.92,Voice,,0,0,0,,Angkor Wat was\Nbuilt for Vishnu,
+Dialogue: 0,0:01:15.94,0:01:17.44,Voice,,0,0,0,,later becoming Buddhist.
+Dialogue: 0,0:01:17.47,0:01:18.43,Voice,,0,0,0,,In Vietnam,
+Dialogue: 0,0:01:18.46,0:01:21.24,Voice,,0,0,0,,Champa’s rulers honoured\NShiva at My Son,
+Dialogue: 0,0:01:21.26,0:01:24.70,Voice,,0,0,0,,while northern Dai Viet was\Nshaped more strongly by China.
+Dialogue: 0,0:01:24.72,0:01:27.79,Voice,,0,0,0,,Indian epics became\NLaos’s Phra Lak Phra Lam,
+Dialogue: 0,0:01:27.81,0:01:29.19,Voice,,0,0,0,,Thailand’s Ramakien
+Dialogue: 0,0:01:29.21,0:01:30.92,Voice,,0,0,0,,and Cambodia’s Reamker.
+Dialogue: 0,0:01:30.94,0:01:32.08,Voice,,0,0,0,,Across the islands,
+Dialogue: 0,0:01:32.11,0:01:33.83,Voice,,0,0,0,,Sanskrit and Indic\Nscripts appeared
+Dialogue: 0,0:01:33.85,0:01:36.01,Voice,,0,0,0,,in Kutai and Tarumanagara.
+Dialogue: 0,0:01:36.03,0:01:37.34,Voice,,0,0,0,,From the seventh century,
+Dialogue: 0,0:01:37.36,0:01:39.01,Voice,,0,0,0,,Buddhist Srivijaya controlled
+Dialogue: 0,0:01:39.03,0:01:41.17,Voice,,0,0,0,,key maritime ports\Nfrom Sumatra.
+Dialogue: 0,0:01:41.20,0:01:43.07,Voice,,0,0,0,,Its ruler Balaputradeva
+Dialogue: 0,0:01:43.10,0:01:44.85,Voice,,0,0,0,,founded a monastery\Nat Nalanda
+Dialogue: 0,0:01:44.87,0:01:47.27,Voice,,0,0,0,,with support from\NPala king Devapala.
+Dialogue: 0,0:01:47.29,0:01:50.29,Voice,,0,0,0,,In Java, the Sailendras\Nbuilt Borobudur;
+Dialogue: 0,0:01:50.31,0:01:52.35,Voice,,0,0,0,,Hindu Mataram\Nbuilt Prambanan.
+Dialogue: 0,0:01:52.38,0:01:55.71,Voice,,0,0,0,,Majapahit later became\Na major Javanese power.
+Dialogue: 0,0:01:55.73,0:01:57.03,Voice,,0,0,0,,In 1025,
+Dialogue: 0,0:01:57.06,0:01:58.68,Voice,,0,0,0,,Rajendra Chola’s navy
+Dialogue: 0,0:01:58.71,0:02:00.40,Voice,,0,0,0,,raided Srivijaya’s ports.
+Dialogue: 0,0:02:00.42,0:02:02.58,Voice,,0,0,0,,The Philippines joined\Nthese networks too.
+Dialogue: 0,0:02:02.60,0:02:04.85,Voice,,0,0,0,,The tenth-century\NLaguna Copperplate,
+Dialogue: 0,0:02:04.88,0:02:06.58,Voice,,0,0,0,,written in an\NIndic-derived script
+Dialogue: 0,0:02:06.61,0:02:08.81,Voice,,0,0,0,,with Sanskrit and Old\NMalay elements,
+Dialogue: 0,0:02:08.84,0:02:11.10,Voice,,0,0,0,,links Luzon to\Nthe wider Malay world,
+Dialogue: 0,0:02:11.12,0:02:13.87,Voice,,0,0,0,,though it does not prove\Nan Indian-ruled kingdom.
+Dialogue: 0,0:02:13.90,0:02:15.08,Voice,,0,0,0,,Over centuries,
+Dialogue: 0,0:02:15.11,0:02:18.14,Voice,,0,0,0,,Hinduism and Buddhism\Nblended with local beliefs.
+Dialogue: 0,0:02:18.16,0:02:20.85,Voice,,0,0,0,,Sanskrit words,\Nscripts, epics,
+Dialogue: 0,0:02:20.87,0:02:23.40,Voice,,0,0,0,,temple architecture,\Ndance and theatre
+Dialogue: 0,0:02:23.43,0:02:25.58,Voice,,0,0,0,,took distinct Southeast\NAsian forms—from
+Dialogue: 0,0:02:25.60,0:02:27.32,Voice,,0,0,0,,Javanese wayang kulit
+Dialogue: 0,0:02:27.34,0:02:28.38,Voice,,0,0,0,,to Thai Khon
+Dialogue: 0,0:02:28.41,0:02:29.88,Voice,,0,0,0,,and Khmer Sbek Thom.
+Dialogue: 0,0:02:29.91,0:02:33.07,Voice,,0,0,0,,Islam later spread across\Nmaritime Southeast Asia;
+Dialogue: 0,0:02:33.09,0:02:35.72,Voice,,0,0,0,,Christianity transformed\Nthe Philippines.
+Dialogue: 0,0:02:35.75,0:02:38.66,Voice,,0,0,0,,Yet Indian heritage\Nsurvives in Hindu Bali,
+Dialogue: 0,0:02:38.69,0:02:40.06,Voice,,0,0,0,,Buddhist traditions,
+Dialogue: 0,0:02:40.08,0:02:41.42,Voice,,0,0,0,,royal ceremonies,
+Dialogue: 0,0:02:41.45,0:02:44.31,Voice,,0,0,0,,languages and Ramayana\Nperformances.
+Dialogue: 0,0:02:44.33,0:02:46.93,Voice,,0,0,0,,Nineteenth- and\Ntwentieth-century Indian migrants
+Dialogue: 0,0:02:46.95,0:02:48.95,Voice,,0,0,0,,added another\Nlayer in Malaya,
+Dialogue: 0,0:02:48.97,0:02:50.73,Voice,,0,0,0,,Burma and Singapore.
+Dialogue: 0,0:02:50.75,0:02:53.74,Voice,,0,0,0,,There was NO single\Nend to Indianization.
+Dialogue: 0,0:02:53.76,0:02:55.02,Voice,,0,0,0,,It became a shared,
+Dialogue: 0,0:02:55.04,0:02:57.07,Voice,,0,0,0,,continually\Nchanging heritage.

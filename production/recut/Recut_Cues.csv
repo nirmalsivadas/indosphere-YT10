@@ -1,0 +1,21 @@
+﻿Art,Subject,Map,In MM:SS:FF,Out MM:SS:FF,In frame,Out frame,Fade in begins,Fade in ends,Fade out begins,Fade out ends,Moving locator,File
+1,Bay of Bengal trade,M01-03,00:14:21,00:19:28,441,598,423,459,580,616,True,assets/images/chatgpt_generated/01-bay-of-bengal-trade.png
+2,Monk and Brahmin at sea,M01-04,00:19:28,00:24:27,598,747,580,616,729,765,True,assets/images/chatgpt_generated/02-monk-and-brahmin-at-sea.png
+5,Cham stone carver,M03-05,00:24:27,00:29:00,747,870,729,765,852,888,True,assets/images/chatgpt_generated/05-cham-stone-carver.png
+4,Mulavarman at Kutai,M02-06,00:34:00,00:39:06,1020,1176,1002,1038,1158,1194,True,assets/images/chatgpt_generated/04-mulavarman-at-kutai.png
+3,Funan court,M02-07,00:39:06,00:44:24,1176,1344,1158,1194,1326,1362,True,assets/images/chatgpt_generated/03-funan-court.png
+6,Pyu Buddhist procession,M04-10,00:55:05,00:59:06,1655,1776,1637,1673,1758,1794,True,assets/images/chatgpt_generated/06-pyu-buddhist-procession.png
+7,Jayavarman II,M05-13,01:05:14,01:09:26,1964,2096,1946,1982,2078,2114,True,assets/images/chatgpt_generated/07-jayavarman-ii.png
+8,Angkor Wat construction,M05-13,01:09:26,01:14:03,2096,2223,2078,2114,2205,2241,True,assets/images/chatgpt_generated/08-angkor-wat-construction.png
+9,Jayavarman VII at Bayon,M05-14,01:14:03,01:17:25,2223,2335,2205,2241,2317,2353,True,assets/images/chatgpt_generated/09-jayavarman-vii-at-bayon.png
+19,My Son sanctuary,M04-15,01:17:25,01:21:20,2335,2450,2317,2353,2432,2468,False,assets/images/chatgpt_generated/19-my-son.png
+10,Srivijaya harbour,M06-18,01:36:00,01:40:20,2880,3020,2862,2898,3002,3038,True,assets/images/chatgpt_generated/10-srivijaya-harbour.png
+11,Balaputradeva’s gift,M06-19,01:40:20,01:46:05,3020,3185,3002,3038,3167,3203,True,assets/images/chatgpt_generated/11-balaputradevas-gift.png
+12,Borobudur,M07-20,01:46:05,01:49:19,3185,3289,3167,3203,3271,3307,True,assets/images/chatgpt_generated/12-borobudur.png
+13,Prambanan,M07-20,01:49:19,01:53:02,3289,3392,3271,3307,3374,3410,True,assets/images/chatgpt_generated/13-prambanan.png
+15,Majapahit court,M07-21,01:53:02,01:56:15,3392,3495,3374,3410,3477,3513,True,assets/images/chatgpt_generated/15-majapahit-court.png
+14,Chola expedition,M08-22,01:56:15,02:00:14,3495,3614,3477,3513,3596,3632,True,assets/images/chatgpt_generated/14-chola-expedition.png
+17,Wayang kulit,M12-28,02:22:00,02:26:02,4260,4382,4242,4278,4364,4400,True,assets/images/chatgpt_generated/17-wayang-kulit.png
+16,Thai Khon,M12-28,02:26:02,02:29:25,4382,4495,4364,4400,4477,4513,True,assets/images/chatgpt_generated/16-thai-khon.png
+20,Malacca harbour,M10-29,02:29:25,02:33:08,4495,4598,4477,4513,4580,4616,True,assets/images/chatgpt_generated/20-malacca.png
+18,Hindu Bali,M12-32,02:36:13,02:40:24,4693,4824,4675,4711,4806,4842,True,assets/images/chatgpt_generated/18-hindu-bali.png

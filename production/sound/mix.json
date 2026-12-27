@@ -1,0 +1,864 @@
+{
+  "levels": {
+    "voiceRms": -22.549,
+    "scoreRms": -40.28,
+    "effectsRms": -45.316,
+    "masterRms": -22.02,
+    "gain": 1.0511566400527954,
+    "peak": 0.8560000061988831
+  },
+  "cues": [
+    {
+      "at": 0,
+      "sound": "Crossing",
+      "duration": 25.95,
+      "target": -31
+    },
+    {
+      "at": 0,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 2.2,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 3.2,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 7.21,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 7.4,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 7.4,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 8,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 11,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 14.476666666666667,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 14.7,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 15.2,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 15.4,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 18,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 18.8,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 19.7,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 21,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 21.009999999999998,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 21.4,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 23,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 24.9,
+      "sound": "Inscriptions",
+      "duration": 21.3,
+      "target": -33
+    },
+    {
+      "at": 25.009999999999998,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 25.3,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 25.4,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 33.61,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 34.0,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 34.15,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 39.24333333333333,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 39.6,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 39.63333333333333,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 42,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 45.2,
+      "sound": "Monks",
+      "duration": 21.0,
+      "target": -33
+    },
+    {
+      "at": 45.376666666666665,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 45.766666666666666,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 49,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 51.61,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 52,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 52,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 52,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 54.943333333333335,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 55.333333333333336,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 55.5,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 56,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 58.31,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 58.65,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 58.7,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 59,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 61.776666666666664,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 62.166666666666664,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 62.3,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 64.9,
+      "sound": "Angkor",
+      "duration": 13.2,
+      "target": -30
+    },
+    {
+      "at": 65.07666666666667,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 65.46666666666667,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 65.58,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 66,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 71.71,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 72.15,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 73,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 76.9,
+      "sound": "Epic",
+      "duration": 14.9,
+      "target": -33
+    },
+    {
+      "at": 77.07666666666667,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 77.46666666666667,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 78.5,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 84.34333333333333,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 85.1,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 90.3,
+      "sound": "Straits",
+      "duration": 17.6,
+      "target": -31
+    },
+    {
+      "at": 90.54333333333334,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 90.93333333333334,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 95.64333333333333,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 96,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 96.03333333333333,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 96.6,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 97,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 99,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 100,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 100.81,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 101.2,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 102.5,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 103,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 103.1,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 106.6,
+      "sound": "Java",
+      "duration": 9.4,
+      "target": -32
+    },
+    {
+      "at": 106.91,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 107.3,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 107.37,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 108,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 110.46,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 111.97666666666666,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 112,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 112.36666666666666,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 115.34333333333333,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 115.35,
+      "sound": "Fleet",
+      "duration": 5.5,
+      "target": -29
+    },
+    {
+      "at": 115.7,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 115.73333333333333,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 115.78,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 115.8,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 116.8,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 117,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 117.85,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 117.9,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 118.35,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 118.92,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 119.44,
+      "sound": "Fleet impact",
+      "duration": 1.14,
+      "target": -34
+    },
+    {
+      "at": 119.94,
+      "sound": "Laguna",
+      "duration": 14.56,
+      "target": -34
+    },
+    {
+      "at": 120.04333333333334,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 121,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 122.21,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 123,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 128.44333333333336,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 128.5,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 128.6,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 129.4,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 133.3,
+      "sound": "Stage",
+      "duration": 17.2,
+      "target": -33
+    },
+    {
+      "at": 133.51000000000002,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 133.9,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 134,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 134.5,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 137.77666666666667,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 138.16666666666666,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 143.04333333333335,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 145.5,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 146,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 149.3,
+      "sound": "New ports",
+      "duration": 15.7,
+      "target": -33
+    },
+    {
+      "at": 149.51000000000002,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 149.9,
+      "sound": "Atlas turn",
+      "duration": 0.55,
+      "target": -39
+    },
+    {
+      "at": 150,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 150,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 151,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 152.71,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 155.34333333333333,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 156,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 158.31,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 158.8,
+      "sound": "Quiet temple grounds",
+      "duration": 3.38,
+      "target": -44
+    },
+    {
+      "at": 159.4,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 163.94333333333336,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 164,
+      "sound": "Memory",
+      "duration": 14.5,
+      "target": -31
+    },
+    {
+      "at": 164.3,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 165,
+      "sound": "Timber and oars",
+      "duration": 2.38,
+      "target": -37
+    },
+    {
+      "at": 166,
+      "sound": "Market courtyard",
+      "duration": 3.47,
+      "target": -42
+    },
+    {
+      "at": 170.3766666666667,
+      "sound": "Map transition",
+      "duration": 0.91,
+      "target": -41
+    },
+    {
+      "at": 171,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    },
+    {
+      "at": 172,
+      "sound": "Wind",
+      "duration": 3.64,
+      "target": -41
+    },
+    {
+      "at": 173.6,
+      "sound": "Temple chime",
+      "duration": 2.67,
+      "target": -40
+    },
+    {
+      "at": 174.5,
+      "sound": "Waves",
+      "duration": 3.65,
+      "target": -39
+    }
+  ]
+}

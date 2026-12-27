@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "id": "pcd519ccffb98480c977f5dd4d09003e6",
+  "revision": 15,
+  "history": [
+    {
+      "time": "2026-12-27T09:24:16.596218+00:00",
+      "event": "created"
+    },
+    {
+      "time": "2026-12-27T09:26:30.199086+00:00",
+      "event": "import narration"
+    },
+    {
+      "time": "2026-12-27T09:42:37.900541+00:00",
+      "event": "import M01-01"
+    },
+    {
+      "time": "2026-12-27T09:42:37.998998+00:00",
+      "event": "import M01-02"
+    },
+    {
+      "time": "2026-12-27T09:42:38.085001+00:00",
+      "event": "import M01-03"
+    },
+    {
+      "time": "2026-12-27T09:42:38.150379+00:00",
+      "event": "import M01-04"
+    },
+    {
+      "time": "2026-12-27T09:42:38.252726+00:00",
+      "event": "import M03-05"
+    },
+    {
+      "time": "2026-12-27T09:42:38.313413+00:00",
+      "event": "import M02-06"
+    },
+    {
+      "time": "2026-12-27T09:42:38.381989+00:00",
+      "event": "import M02-07"
+    },
+    {
+      "time": "2026-12-27T09:42:38.448985+00:00",
+      "event": "import M03-08"
+    },
+    {
+      "time": "2026-12-27T09:42:38.507936+00:00",
+      "event": "import M09-09"
+    },
+    {
+      "time": "2026-12-27T09:42:38.567941+00:00",
+      "event": "import M04-10"
+    },
+    {
+      "time": "2026-12-27T09:42:38.624870+00:00",
+      "event": "import M09-11"
+    },
+    {
+      "time": "2026-12-27T09:42:38.682466+00:00",
+      "event": "import M04-12"
+    },
+    {
+      "time": "2026-12-27T09:42:38.738170+00:00",
+      "event": "import M05-13"
+    }
+  ],
+  "topic": "The Indosphere: How India Shaped Southeast Asia",
+  "audience": "general",
+  "platform": "YouTube Shorts",
+  "style": "Historical atlas",
+  "profile": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {},
+  "claims": {},
+  "shots": {},
+  "order": [],
+  "editorial": {
+    "hook": "",
+    "structure": "",
+    "script": "",
+    "narration": ""
+  },
+  "assets": {
+    "narration": {
+      "file": "assets/da3b22f4b0fd0bbf790a4011aac566dd81e8c6be3b70e319ae13aee14e2c0312.mp3",
+      "sha256": "da3b22f4b0fd0bbf790a4011aac566dd81e8c6be3b70e319ae13aee14e2c0312",
+      "source": "original",
+      "provider": "local",
+      "rights": "User-supplied ElevenLabs narration for private review",
+      "scope": "private",
+      "state": "draft"
+    },
+    "M01-01": {
+      "file": "assets/59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a.mp4",
+      "sha256": "59c60b203fd6474f303aa1e3391a231c0b9446f53c5ace8db91ea350ba7b678a",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-02": {
+      "file": "assets/3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157.mp4",
+      "sha256": "3a953070c3f7feddcac60be8d6ca039b3481c97ca784a50b1fa184bfa4f65157",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-03": {
+      "file": "assets/b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb.mp4",
+      "sha256": "b52066b2e91497318f5b4fa17381ea2f76d6c10e92518b920cffcd0e56efefdb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M01-04": {
+      "file": "assets/00a01cea16bb6918dc8b358efd3167f3c495ad3e533c39d4f74cf7d9cd4c8e63.mp4",
+      "sha256": "00a01cea16bb6918dc8b358efd3167f3c495ad3e533c39d4f74cf7d9cd4c8e63",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M03-05": {
+      "file": "assets/b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee.mp4",
+      "sha256": "b97c0e327d3c87e0f1d8d367f9002cfcbab437b34b4c89fcce0ba723989293ee",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M02-06": {
+      "file": "assets/36d88c1bf14a6478160186a7484c0da6d273617d2fabc8f749c11729b28fe5b5.mp4",
+      "sha256": "36d88c1bf14a6478160186a7484c0da6d273617d2fabc8f749c11729b28fe5b5",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M02-07": {
+      "file": "assets/5c3c8e85c8daaf57517ec5782f1bf667e8b96c04892b28f9cf59578387312bbb.mp4",
+      "sha256": "5c3c8e85c8daaf57517ec5782f1bf667e8b96c04892b28f9cf59578387312bbb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M03-08": {
+      "file": "assets/1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c.mp4",
+      "sha256": "1f719699601aef2ae62943c40706cac0006ec25a904dea4a6387a74c8cc1190c",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-09": {
+      "file": "assets/90217b4b1d76350e6c00822f2fb16c011d635a90e390447a8546ff34bc3b27c7.mp4",
+      "sha256": "90217b4b1d76350e6c00822f2fb16c011d635a90e390447a8546ff34bc3b27c7",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M04-10": {
+      "file": "assets/1613a3591495eb04d3af5ec4f078a296a20d88c5f76c933707e0f5b8475a7877.mp4",
+      "sha256": "1613a3591495eb04d3af5ec4f078a296a20d88c5f76c933707e0f5b8475a7877",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M09-11": {
+      "file": "assets/6913f00f41abc9c91087e83f0873f1a56f580e4363997af54310e17778b339b4.mp4",
+      "sha256": "6913f00f41abc9c91087e83f0873f1a56f580e4363997af54310e17778b339b4",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M04-12": {
+      "file": "assets/92a49794a51ae2189b901ecf1e28595cf5cf2b159bb2fe340be59cbb0960fb3b.mp4",
+      "sha256": "92a49794a51ae2189b901ecf1e28595cf5cf2b159bb2fe340be59cbb0960fb3b",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    },
+    "M05-13": {
+      "file": "assets/02db5813500287b7f69f0dc107c8662f9d8855d0728d6a307f879c42c092e8bb.mp4",
+      "sha256": "02db5813500287b7f69f0dc107c8662f9d8855d0728d6a307f879c42c092e8bb",
+      "source": "PyQGIS and original motion",
+      "provider": "local",
+      "rights": "Original atlas with public-domain Natural Earth base",
+      "scope": "cleared",
+      "state": "draft"
+    }
+  },
+  "audio": {},
+  "decisions": {},
+  "qa": {},
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 0
+}

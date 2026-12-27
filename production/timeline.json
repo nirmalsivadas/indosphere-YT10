@@ -1,0 +1,977 @@
+[
+  {
+    "cue": 0,
+    "map": 1,
+    "title": "The Indosphere",
+    "date": "INDIA  /  SOUTHEAST ASIA",
+    "cam": [
+      99,
+      9,
+      60
+    ],
+    "labels": [
+      "India",
+      "Myanmar",
+      "Philippines",
+      "Sumatra",
+      "Borneo",
+      "Java"
+    ],
+    "routes": [
+      "east",
+      "sail",
+      "malay"
+    ],
+    "zones": [],
+    "note": "How India shaped Southeast Asia",
+    "special": "open",
+    "start": 0,
+    "end": 228,
+    "id": "M01-01"
+  },
+  {
+    "cue": 4,
+    "map": 1,
+    "title": "A sea of exchange",
+    "date": "c. 200 BCE – 300 CE",
+    "cam": [
+      94,
+      10,
+      46
+    ],
+    "labels": [
+      "India",
+      "Bengal",
+      "Bay_of_Bengal",
+      "Myanmar",
+      "Malay_Peninsula",
+      "Sumatra",
+      "Sri_Lanka"
+    ],
+    "routes": [
+      "coast",
+      "east",
+      "return"
+    ],
+    "zones": [],
+    "note": "Merchants sailed in both directions",
+    "special": "",
+    "start": 228,
+    "end": 446,
+    "id": "M01-02"
+  },
+  {
+    "cue": 7,
+    "map": 1,
+    "title": "The monsoon crossing",
+    "date": "EARLY CENTURIES CE",
+    "cam": [
+      89,
+      13,
+      31
+    ],
+    "labels": [
+      "Tamilakam",
+      "Tamralipti",
+      "Kaveripattinam",
+      "Andaman_Sea",
+      "Kra",
+      "Kedah",
+      "Sri_Lanka"
+    ],
+    "routes": [
+      "east",
+      "coast",
+      "wind1",
+      "wind2",
+      "west"
+    ],
+    "zones": [],
+    "note": "Summer winds reverse in winter",
+    "special": "wind",
+    "start": 446,
+    "end": 642,
+    "id": "M01-03"
+  },
+  {
+    "cue": 10,
+    "map": 1,
+    "title": "Ports of the bay",
+    "date": "EARLY CENTURIES CE",
+    "cam": [
+      90,
+      11,
+      29
+    ],
+    "labels": [
+      "Coromandel",
+      "Bay_of_Bengal",
+      "Kaveripattinam",
+      "Kedah",
+      "Thaton",
+      "Barus"
+    ],
+    "routes": [
+      "east",
+      "return",
+      "coast"
+    ],
+    "zones": [],
+    "note": "Coastal trade and open-water passages",
+    "special": "",
+    "start": 642,
+    "end": 762,
+    "id": "M01-04"
+  },
+  {
+    "cue": 12,
+    "map": 3,
+    "title": "The language of courts",
+    "date": "4TH – 8TH CENTURIES",
+    "cam": [
+      95,
+      12,
+      54
+    ],
+    "labels": [
+      "Gupta",
+      "Kanchipuram",
+      "Mamallapuram",
+      "My_Son",
+      "Palembang"
+    ],
+    "routes": [
+      "scr1",
+      "scr2",
+      "scr3"
+    ],
+    "zones": [
+      "Gupta",
+      "Pallavas"
+    ],
+    "note": "Sanskrit in royal inscriptions",
+    "special": "script",
+    "start": 762,
+    "end": 1020,
+    "id": "M03-05"
+  },
+  {
+    "cue": 16,
+    "map": 2,
+    "title": "The stones of Kutai",
+    "date": "c. 4TH – 5TH CENTURIES",
+    "cam": [
+      114.4,
+      0.6,
+      11
+    ],
+    "labels": [
+      "Borneo",
+      "Kutai"
+    ],
+    "routes": [],
+    "zones": [
+      "Kutai"
+    ],
+    "note": "Seven yūpa record royal offerings",
+    "special": "kutai",
+    "start": 1020,
+    "end": 1189,
+    "id": "M02-06"
+  },
+  {
+    "cue": 19,
+    "map": 2,
+    "title": "Delta and coast",
+    "date": "c. 4TH – 6TH CENTURIES",
+    "cam": [
+      106.1,
+      13.1,
+      10
+    ],
+    "labels": [
+      "Funan",
+      "Oc_Eo",
+      "Mekong",
+      "Champa",
+      "My_Son"
+    ],
+    "routes": [
+      "delta"
+    ],
+    "zones": [
+      "Funan",
+      "Champa"
+    ],
+    "note": "Funan in the delta  ·  Cham coastal centres",
+    "special": "",
+    "start": 1189,
+    "end": 1373,
+    "id": "M02-07"
+  },
+  {
+    "cue": 21,
+    "map": 3,
+    "title": "Courts and monasteries",
+    "date": "4TH – 11TH CENTURIES",
+    "cam": [
+      85,
+      17,
+      25
+    ],
+    "labels": [
+      "Kanchipuram",
+      "Mamallapuram",
+      "Nagapattinam",
+      "Nalanda",
+      "Tamralipti"
+    ],
+    "routes": [
+      "school"
+    ],
+    "zones": [
+      "Pallavas",
+      "Cholas",
+      "Palas"
+    ],
+    "note": "Pallava scripts  ·  Chola ports  ·  Pala learning",
+    "special": "sources",
+    "start": 1373,
+    "end": 1560,
+    "id": "M03-08"
+  },
+  {
+    "cue": 24,
+    "map": 9,
+    "title": "Monastic journeys",
+    "date": "12TH – 15TH CENTURIES",
+    "cam": [
+      91,
+      14,
+      30
+    ],
+    "labels": [
+      "Sri_Lanka",
+      "Thaton",
+      "Pagan",
+      "Sukhothai"
+    ],
+    "routes": [
+      "sri",
+      "mon"
+    ],
+    "zones": [],
+    "note": "Theravada lineages across the bay",
+    "special": "",
+    "start": 1560,
+    "end": 1660,
+    "id": "M09-09"
+  },
+  {
+    "cue": 25,
+    "map": 4,
+    "title": "The Pyu cities",
+    "date": "c. 4TH – 9TH CENTURIES",
+    "cam": [
+      95.6,
+      20.62,
+      6
+    ],
+    "labels": [
+      "Halin",
+      "Beikthano",
+      "Sri_Ksetra"
+    ],
+    "routes": [
+      "faith"
+    ],
+    "zones": [
+      "Pyu"
+    ],
+    "note": "Buddhist centres of the Irrawaddy valley",
+    "special": "",
+    "start": 1660,
+    "end": 1761,
+    "id": "M04-10"
+  },
+  {
+    "cue": 27,
+    "map": 9,
+    "title": "Anawrahta’s Pagan",
+    "date": "11TH CENTURY",
+    "cam": [
+      96.3,
+      19.6,
+      8.5
+    ],
+    "labels": [
+      "Pagan",
+      "Thaton",
+      "Pegu"
+    ],
+    "routes": [],
+    "zones": [
+      "Pagan"
+    ],
+    "note": "Royal patronage of Theravada Buddhism",
+    "special": "",
+    "start": 1761,
+    "end": 1865,
+    "id": "M09-11"
+  },
+  {
+    "cue": 29,
+    "map": 4,
+    "title": "Mon Buddhist art",
+    "date": "6TH – 9TH CENTURIES",
+    "cam": [
+      102.6,
+      14.7,
+      11.7
+    ],
+    "labels": [
+      "Dvaravati",
+      "Nakhon_Pathom",
+      "Chenla",
+      "Sambor_Prei_Kuk",
+      "Oc_Eo"
+    ],
+    "routes": [
+      "mon"
+    ],
+    "zones": [
+      "Dvaravati",
+      "Chenla"
+    ],
+    "note": "Mon centres and early Khmer courts",
+    "special": "",
+    "start": 1865,
+    "end": 1964,
+    "id": "M04-12"
+  },
+  {
+    "cue": 30,
+    "map": 5,
+    "title": "The rise of Angkor",
+    "date": "c. 802  /  JAYAVARMAN II",
+    "cam": [
+      104.65,
+      13.22,
+      3.7
+    ],
+    "labels": [
+      "Phnom_Kulen",
+      "Hariharalaya",
+      "Tonle_Sap",
+      "Mekong",
+      "Sambor_Prei_Kuk"
+    ],
+    "routes": [
+      "king"
+    ],
+    "zones": [
+      "Kulen"
+    ],
+    "note": "802 is a traditional foundation date",
+    "special": "kulen",
+    "start": 1964,
+    "end": 2163,
+    "id": "M05-13"
+  },
+  {
+    "cue": 34,
+    "map": 5,
+    "title": "Angkor Wat",
+    "date": "12TH – 13TH CENTURIES",
+    "cam": [
+      103.889,
+      13.416,
+      0.37
+    ],
+    "labels": [
+      "West_Baray",
+      "Angkor_Wat",
+      "Angkor_Thom",
+      "Bayon"
+    ],
+    "routes": [],
+    "zones": [],
+    "note": "Vishnu’s temple later became Buddhist",
+    "special": "water",
+    "start": 2163,
+    "end": 2324,
+    "id": "M05-14"
+  },
+  {
+    "cue": 37,
+    "map": 4,
+    "title": "Two traditions in Vietnam",
+    "date": "11TH – 13TH CENTURIES",
+    "cam": [
+      106.7,
+      18.9,
+      13
+    ],
+    "labels": [
+      "China",
+      "Dai_Viet",
+      "Thang_Long",
+      "Champa",
+      "My_Son"
+    ],
+    "routes": [
+      "north"
+    ],
+    "zones": [
+      "Dai_Viet",
+      "Champa"
+    ],
+    "note": "The Cham sanctuary of Shiva at Mỹ Sơn",
+    "special": "",
+    "start": 2324,
+    "end": 2542,
+    "id": "M04-15"
+  },
+  {
+    "cue": 40,
+    "map": 9,
+    "title": "The Ramayana retold",
+    "date": "REGIONAL TRADITIONS",
+    "cam": [
+      102.63,
+      15.45,
+      11
+    ],
+    "labels": [
+      "Vientiane",
+      "Bangkok",
+      "Phnom_Penh",
+      "Ava"
+    ],
+    "routes": [
+      "epic"
+    ],
+    "zones": [],
+    "note": "Local versions of the epic",
+    "special": "epics",
+    "start": 2542,
+    "end": 2728,
+    "id": "M09-16"
+  },
+  {
+    "cue": 43,
+    "map": 2,
+    "title": "Writing on stone",
+    "date": "4TH – 5TH CENTURIES",
+    "cam": [
+      111.7,
+      -3.28,
+      17
+    ],
+    "labels": [
+      "Borneo",
+      "Kutai",
+      "Java",
+      "Tarumanagara",
+      "Ciaruteun"
+    ],
+    "routes": [
+      "scr4"
+    ],
+    "zones": [
+      "Tarumanagara",
+      "Kutai"
+    ],
+    "note": "Sanskrit evidence in two royal centres",
+    "special": "",
+    "start": 2728,
+    "end": 2881,
+    "id": "M02-17"
+  },
+  {
+    "cue": 46,
+    "map": 6,
+    "title": "Srivijaya",
+    "date": "7TH – 10TH CENTURIES",
+    "cam": [
+      102.8,
+      0.43,
+      15.6
+    ],
+    "labels": [
+      "Kedah",
+      "Malacca_Strait",
+      "Jambi",
+      "Palembang",
+      "Sunda_Strait",
+      "Sumatra",
+      "Kota_Kapur"
+    ],
+    "routes": [
+      "ports",
+      "sunda",
+      "jambi"
+    ],
+    "zones": [
+      "Straits"
+    ],
+    "note": "A maritime power anchored in ports",
+    "special": "",
+    "start": 2881,
+    "end": 3036,
+    "id": "M06-18"
+  },
+  {
+    "cue": 49,
+    "map": 6,
+    "title": "From Sumatra to Nalanda",
+    "date": "9TH CENTURY  /  DEVAPALA",
+    "cam": [
+      95.4,
+      11.2,
+      35
+    ],
+    "labels": [
+      "Nalanda",
+      "Tamralipti",
+      "Kedah",
+      "Palembang",
+      "Bay_of_Bengal"
+    ],
+    "routes": [
+      "bihar"
+    ],
+    "zones": [
+      "Palas"
+    ],
+    "note": "Five villages supported the monastery",
+    "special": "",
+    "start": 3036,
+    "end": 3219,
+    "id": "M06-19"
+  },
+  {
+    "cue": 52,
+    "map": 7,
+    "title": "Java’s temple country",
+    "date": "8TH – 10TH CENTURIES",
+    "cam": [
+      110.37,
+      -7.62,
+      1.24
+    ],
+    "labels": [
+      "Merapi",
+      "Borobudur",
+      "Prambanan"
+    ],
+    "routes": [
+      "temple"
+    ],
+    "zones": [
+      "Mataram"
+    ],
+    "note": "Sailendra patronage  ·  Buddhist Borobudur",
+    "special": "java",
+    "start": 3219,
+    "end": 3371,
+    "id": "M07-20"
+  },
+  {
+    "cue": 54,
+    "map": 7,
+    "title": "Majapahit",
+    "date": "1293 – 15TH CENTURY",
+    "cam": [
+      112.8,
+      -4.9,
+      18
+    ],
+    "labels": [
+      "Trowulan",
+      "Kediri",
+      "Bali",
+      "Makassar",
+      "Borneo"
+    ],
+    "routes": [
+      "maj1",
+      "maj2"
+    ],
+    "zones": [
+      "Majapahit",
+      "Claims"
+    ],
+    "note": "Court claims extended beyond the core",
+    "special": "maj",
+    "start": 3371,
+    "end": 3472,
+    "id": "M07-21"
+  },
+  {
+    "cue": 55,
+    "map": 8,
+    "title": "The Chola expedition",
+    "date": "1025  /  RAJENDRA CHOLA I",
+    "cam": [
+      92,
+      6,
+      34
+    ],
+    "labels": [
+      "Cholas",
+      "Nagapattinam",
+      "Bay_of_Bengal",
+      "Kedah",
+      "Palembang",
+      "Sumatra"
+    ],
+    "routes": [
+      "raid",
+      "raid2"
+    ],
+    "zones": [
+      "Cholas"
+    ],
+    "note": "Port raids  ·  The fleet’s course is uncertain",
+    "special": "",
+    "start": 3472,
+    "end": 3613,
+    "id": "M08-22"
+  },
+  {
+    "cue": 58,
+    "map": 11,
+    "title": "Luzon and the Malay world",
+    "date": "c. 900 CE",
+    "cam": [
+      114,
+      5.9,
+      29
+    ],
+    "labels": [
+      "Luzon",
+      "Brunei",
+      "Palembang",
+      "Malay_Peninsula",
+      "Java",
+      "My_Son"
+    ],
+    "routes": [
+      "malay",
+      "cham",
+      "malay2"
+    ],
+    "zones": [],
+    "note": "Ports linked the islands to the mainland",
+    "special": "",
+    "start": 3613,
+    "end": 3678,
+    "id": "M11-23"
+  },
+  {
+    "cue": 59,
+    "map": 11,
+    "title": "The Laguna Copperplate",
+    "date": "900 CE  /  LUZON",
+    "cam": [
+      121.35,
+      14.85,
+      4.6
+    ],
+    "labels": [
+      "Luzon",
+      "Laguna"
+    ],
+    "routes": [],
+    "zones": [],
+    "note": "Kawi script  ·  Old Malay and Sanskrit",
+    "special": "laguna",
+    "start": 3678,
+    "end": 3865,
+    "id": "M11-24"
+  },
+  {
+    "cue": 62,
+    "map": 11,
+    "title": "Across the Java Sea",
+    "date": "9TH – 10TH CENTURIES",
+    "cam": [
+      113.2,
+      5,
+      30
+    ],
+    "labels": [
+      "Laguna",
+      "Brunei",
+      "Borneo",
+      "Java",
+      "Palembang"
+    ],
+    "routes": [
+      "luzon",
+      "malay"
+    ],
+    "zones": [],
+    "note": "The inscription attests contact, not rule",
+    "special": "",
+    "start": 3865,
+    "end": 4017,
+    "id": "M11-25"
+  },
+  {
+    "cue": 64,
+    "map": 9,
+    "title": "Theravada networks",
+    "date": "14TH – 16TH CENTURIES",
+    "cam": [
+      92.5,
+      13.85,
+      33
+    ],
+    "labels": [
+      "Sri_Lanka",
+      "Pegu",
+      "Sukhothai",
+      "Lan_Xang",
+      "Angkor"
+    ],
+    "routes": [
+      "faith2",
+      "faith3"
+    ],
+    "zones": [
+      "Sukhothai",
+      "Lan_Xang"
+    ],
+    "note": "Monks travelled between royal centres",
+    "special": "",
+    "start": 4017,
+    "end": 4145,
+    "id": "M09-26"
+  },
+  {
+    "cue": 66,
+    "map": 9,
+    "title": "New centres of power",
+    "date": "14TH – EARLY 18TH CENTURIES",
+    "cam": [
+      101.34,
+      16.9,
+      14
+    ],
+    "labels": [
+      "Ava",
+      "Pegu",
+      "Ayutthaya",
+      "Lan_Xang",
+      "Phnom_Penh",
+      "Luang_Prabang"
+    ],
+    "routes": [
+      "faith3"
+    ],
+    "zones": [
+      "Ava",
+      "Ayutthaya",
+      "Lan_Xang"
+    ],
+    "note": "Burmese, Tai, Lao and Khmer courts",
+    "special": "",
+    "start": 4145,
+    "end": 4303,
+    "id": "M09-27"
+  },
+  {
+    "cue": 68,
+    "map": 12,
+    "title": "The performing arts",
+    "date": "LIVING TRADITIONS",
+    "cam": [
+      105,
+      3.3,
+      27
+    ],
+    "labels": [
+      "Yogyakarta",
+      "Bangkok",
+      "Angkor"
+    ],
+    "routes": [
+      "perform"
+    ],
+    "zones": [],
+    "note": "Stories passed from stage to stage",
+    "special": "stage",
+    "start": 4303,
+    "end": 4497,
+    "id": "M12-28"
+  },
+  {
+    "cue": 72,
+    "map": 10,
+    "title": "Muslim trading ports",
+    "date": "13TH – EARLY 17TH CENTURIES",
+    "cam": [
+      107.3,
+      -0.16,
+      32
+    ],
+    "labels": [
+      "Pasai",
+      "Aceh",
+      "Malacca",
+      "Demak",
+      "Brunei",
+      "Makassar"
+    ],
+    "routes": [
+      "islam",
+      "islam2",
+      "islam3"
+    ],
+    "zones": [
+      "Demak"
+    ],
+    "note": "Coastal courts changed at different times",
+    "special": "islam",
+    "start": 4497,
+    "end": 4593,
+    "id": "M10-29"
+  },
+  {
+    "cue": 73,
+    "map": 11,
+    "title": "The Philippines",
+    "date": "FROM THE 16TH CENTURY",
+    "cam": [
+      122.04,
+      12.5,
+      11
+    ],
+    "labels": [
+      "Manila",
+      "Cebu",
+      "Luzon"
+    ],
+    "routes": [
+      "christ"
+    ],
+    "zones": [],
+    "note": "Early centres of Christianity",
+    "special": "",
+    "start": 4593,
+    "end": 4672,
+    "id": "M11-30"
+  },
+  {
+    "cue": 74,
+    "map": 12,
+    "title": "Hindu Bali",
+    "date": "16TH CENTURY – PRESENT",
+    "cam": [
+      113.66,
+      -8.14,
+      8.2
+    ],
+    "labels": [
+      "Bali",
+      "East_Java",
+      "Yogyakarta"
+    ],
+    "routes": [
+      "bali"
+    ],
+    "zones": [],
+    "note": "Ritual traditions endure on Bali",
+    "special": "",
+    "start": 4672,
+    "end": 4761,
+    "id": "M12-31"
+  },
+  {
+    "cue": 75,
+    "map": 12,
+    "title": "Court and stage",
+    "date": "MODERN MAINLAND",
+    "cam": [
+      102.8,
+      15.49,
+      14
+    ],
+    "labels": [
+      "Bangkok",
+      "Vientiane",
+      "Phnom_Penh",
+      "Myanmar"
+    ],
+    "routes": [
+      "epic"
+    ],
+    "zones": [],
+    "note": "Buddhist traditions and royal performance",
+    "special": "modern",
+    "start": 4761,
+    "end": 4930,
+    "id": "M12-32"
+  },
+  {
+    "cue": 78,
+    "map": 12,
+    "title": "Indian migration",
+    "date": "19TH – 20TH CENTURIES",
+    "cam": [
+      91.4,
+      12.1,
+      35
+    ],
+    "labels": [
+      "Madras",
+      "Calcutta",
+      "Rangoon",
+      "Penang",
+      "Singapore"
+    ],
+    "routes": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "zones": [],
+    "note": "Burma  ·  Malaya  ·  Singapore",
+    "special": "modern",
+    "start": 4930,
+    "end": 5123,
+    "id": "M12-33"
+  },
+  {
+    "cue": 81,
+    "map": 12,
+    "title": "A shared heritage",
+    "date": "SOUTH AND SOUTHEAST ASIA  /  TODAY",
+    "cam": [
+      100,
+      9,
+      62
+    ],
+    "labels": [
+      "India",
+      "Myanmar",
+      "Philippines",
+      "Thailand",
+      "Cambodia",
+      "Malaysia",
+      "Indonesia",
+      "Bali"
+    ],
+    "routes": [
+      "legacy"
+    ],
+    "zones": [],
+    "note": "Each society made these traditions its own",
+    "special": "modern",
+    "start": 5123,
+    "end": 5355,
+    "id": "M12-34"
+  }
+]
